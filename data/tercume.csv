@@ -562,3 +562,16 @@ Enerji {n} kkal, zülal {m} q;Энергия {n} ккал, белки {m} г;Ene
 Fındıq;Фундук;Hazelnut
 badam;миндаль;almond
 Dil;Язык;Language
+Heyvan üçün;Для животных;For pets
+Uşaq qidası;Детское питание;Baby food
+Dondurulmuş;Замороженное;Frozen
+Konserv, sous;Консервы, соусы;Canned food, sauces
+Ev əşyaları;Товары для дома;Household items
+{n} yeni məlumat əlavə etmisən;Ты добавил новых данных: {n};You added {n} new entries
+Göndərsən, yoxlanandan sonra hamıda görünəcək. Adın və yerin göndərilmir.;Если отправишь, после проверки это увидят все. Имя и местоположение не отправляются.;If you send them, everyone will see them after a check. Your name and location are not sent.
+VYBE-yə göndər;Отправить в VYBE;Send to VYBE
+Göndərildi, təşəkkür edirik!;Отправлено, спасибо!;Sent, thank you!
+{n} məlumat göndərildi, qalanı alınmadı. Bir az sonra yenidən yoxla.;Отправлено: {n}, остальное не удалось. Попробуй позже.;{n} sent, the rest failed. Try again a little later.
+Göndərmək alınmadı. İnterneti yoxla və bir az sonra yenidən bas. Məlumat bu telefonda qalır.;Не удалось отправить. Проверь интернет и нажми позже. Данные остаются на этом телефоне.;Could not send. Check your internet and try again later. The data stays on this phone.
+Barkod düzgün deyil, rəqəmləri yoxla.;Неверный штрихкод, проверь цифры.;The barcode is not valid, check the digits.
+VYBE istifadəçisi, etiketdən yazılıb;пользователь VYBE, с этикетки;VYBE user, from the label

@@ -26,12 +26,22 @@ SITES = {
         "menu": "aside a[href], [role=complementary] a[href]",
         "category": r"^https://bazarstore\.az/[a-z0-9%C-]+(\?.*)?$",
     },
+    # Araz: menyu yalnız klikdən sonra açılır, ona görə bölmələr burada yazılıb. Səhifələmə: ?page=2, hər səhifədə 28 məhsul
     "Araz": {
-        "start": ["https://www.arazmarket.az/az/categories/"],
-        "category": r"/az/categories/[^/?#]+$",
+        "start": ["https://www.arazmarket.az/az/categories/" + s for s in (
+            "sud-ve-emal-olunmus-et-mehsullari-884", "quru-qida-1446", "spirtsiz-ickiler-1027", "sirniyyat-605", "temizlik-322",
+            "yumurta-4151", "corek-ve-mayali-memulatlar-2489", "ag-et-mehsullari-65", "et-mehsullari-4139", "baliq-mehsullari-170",
+            "meyve-terevez-bitkiler-1325", "konservlesdirilmis-mehsullar-1869", "donmus-2386", "quru-meyve-ve-cerezler-1", "saglam-yasam-1140",
+            "usaq-qidasi-ve-qulluq-vasiteleri-207", "kosmetika-ve-qulluq-vasiteleri-1838", "araz-un-memulatlari-2533", "ev-esyalari-1943",
+            "heyvan-yemekleri-ve-qulluq-mehsullari-1913")],
+        "category": None,
+        "item": r"/az/products/",           # blog və kampaniya kartları məhsul deyil
+        "per": 28,
     },
 }
 SKIP = re.compile(r"tutun|siqaret|spirtli|alkoqollu|pive|serab|araq|viski|yeni-il|terea|ploom|cart|login|wishlist|contactus|kateqoriyalar", re.I)
+# Endirim karuselində bu mallar başqa bölmələrdə də çıxır
+ADULT = re.compile(r"\b(pivə|viski|araq|vodka|konyak|brendi|likör|tekila|şərab(?!\s*sirkə)|vermut|siqaret|tütün|nikotin|heets|terea|vape)", re.I)
 KEEP = re.compile(r"spirtsiz|alkoqolsuz", re.I)
 STOP = {401, 403, 429}
 
@@ -54,10 +64,16 @@ EXTRACT = r"""() => {
       if (texts.some(t => /\d+[.,]\d{2}(?!\d)/.test(t))) break; texts = [];
     }
     if (!texts.length) continue;
+    // başlıqdan əvvəlki rəqəmsiz yazı alt kateqoriyadır ("Plitka şokolad"); o, bir üst blokda da ola bilər
+    let sub = '';
+    { const w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT);
+      while (w.nextNode()) { const n = w.currentNode, t = n.textContent.trim();
+        if (h.contains(n)) break;
+        if (t.length > 2 && !/\d|₼|brend|loading|əlavə et/i.test(t)) sub = t; } }
     const a = h.closest('a') || h.querySelector('a') || box.querySelector('a[href]');
     const url = a ? a.href.split('?')[0] : '';
     const key = url + '|' + name; if (seen.has(key)) continue; seen.add(key);
-    out.push({ name, text: texts.join(' '), url, promo });
+    out.push({ name, text: texts.join(' '), url, promo, sub });
   }
   const m = (h1?.parentElement?.textContent || '').match(/(\d+)\s*məhsul/i);
   return { items: out, total: m ? +m[1] : null, title: h1 ? h1.textContent.trim() : document.title };
@@ -92,6 +108,9 @@ class Scanner:
         self.state_file, self.items_file = RAW / f"{shop}-veziyyet.json", RAW / f"{shop}.json"
         self.state = self.read(self.state_file, {})     # kateqoriya -> son baxış vaxtı
         self.items = self.read(self.items_file, {})     # məhsul ünvanı/adı -> {n, p, k, t, u}
+        if cfg.get("item"):
+            self.items = {k: v for k, v in self.items.items() if re.search(cfg["item"], v["u"])}
+            self.state = {k: v for k, v in self.state.items() if k.lstrip("~") in cfg["start"]}
         self.now = datetime.now(timezone.utc).isoformat(timespec="seconds")
         self.robots, self.seen_now, self.pages = {}, 0, 0
 
@@ -106,7 +125,7 @@ class Scanner:
             r = self.ctx.request.get(host + "/robots.txt")
             rp = RobotFileParser()
             if r.status in (401, 403):
-                rp.disallow_all = True
+                raise Blocked(f"robots.txt {r.status} qaytardı, sayt bu serverdən girişə icazə vermir")
             elif r.ok:
                 rp.parse(r.text().splitlines())
             elif 400 <= r.status < 500:
@@ -138,6 +157,9 @@ class Scanner:
 
     def load_all(self):
         """Aşağı sürüşdürür və 'daha çox' düyməsini basır, kart sayı artmayana qədər."""
+        if self.cfg.get("per"):                        # nömrəli səhifələr: sürüşdürmək lazım deyil
+            self.page.wait_for_timeout(500)
+            return self.page.evaluate(EXTRACT)
         best, still = self.page.evaluate(EXTRACT), 0
         got = {i["url"] + i["name"]: i for i in best["items"]}     # virtual siyahıda köhnə kartlar silinə bilər
         while still < 2 and time.monotonic() < self.end:
@@ -161,6 +183,8 @@ class Scanner:
         return best
 
     def links(self):
+        if not self.cfg["category"]:
+            return []
         sel = self.cfg.get("menu", "a[href]")
         hrefs = self.page.eval_on_selector_all(sel, "els => els.map(e => e.href)")
         out = []
@@ -173,18 +197,20 @@ class Scanner:
     def store(self, data, category):
         n = 0
         for i in data["items"]:
+            if (self.cfg.get("item") and not re.search(self.cfg["item"], i["url"])) or ADULT.search(i["name"] + " | " + i["sub"]):
+                continue
             p = price_of(i["name"], i["text"])
             if not p or not .01 < p < 5000:
                 continue
             key = i["url"] or i["name"]
             old = self.items.get(key, {})
-            self.items[key] = {"n": i["name"], "p": p, "k": old.get("k", "") if i["promo"] else category, "t": self.now, "u": i["url"]}
+            self.items[key] = {"n": i["name"], "p": p, "k": i["sub"] or (old.get("k", "") if i["promo"] else category), "t": self.now, "u": i["url"]}
             n += 1
         return n
 
     def category(self, url):
         resume = self.state.pop("~" + url, "")          # əvvəlki dəfə yarımçıq qalıbsa, həmin səhifədən davam
-        base, page_no = url, int(m[1]) if (m := re.search(r"pagenumber=(\d+)", resume)) else 1
+        base, page_no = url, int(m[1]) if (m := re.search(r"[?&]page(?:number)?=(\d+)", resume)) else 1
         if not self.go(resume or url):
             return
         # ən böyük səhifə ölçüsü (Bazarstore: "Göstər")
@@ -200,11 +226,14 @@ class Scanner:
             title, total = title or data["title"], total or data["total"]
             for l in self.links():
                 self.state.setdefault(l, "")
-            n = self.store(data, title)
+            # Bravo-da başlıq hər yerdə eynidir, bölmənin adı ünvandadır
+            n = self.store(data, url.rsplit("/", 1)[-1] if self.shop == "Bravo" else title)
             count += sum(not i["promo"] for i in data["items"])
             self.seen_now += n
             nxt = [h for h in self.page.eval_on_selector_all("a[href*='pagenumber='],a[href*='page=']", "e=>e.map(x=>x.href)")
                    if re.search(rf"[?&]page(?:number)?={page_no + 1}(?:&|$)", h)]
+            if self.cfg.get("per") and total and page_no * self.cfg["per"] < total:
+                nxt = [f"{url}?page={page_no + 1}"]
             if not n or not nxt:
                 break
             if time.monotonic() > self.end:
@@ -247,7 +276,7 @@ class Scanner:
                     except Blocked:
                         raise
                     except Exception as e:
-                        print("  xəta, keçildi:", url, type(e).__name__)
+                        print("  xəta, keçildi:", url, type(e).__name__, str(e).splitlines()[0][:160])
                         self.state[url] = self.now
                     self.save()
             except Blocked as e:
@@ -267,4 +296,11 @@ if __name__ == "__main__":
     a.add_argument("--fasile", type=float, default=2.5, help="səhifələr arası saniyə")
     a.add_argument("--goster", action="store_true")
     o = a.parse_args()
+    # Log həm ekrana, həm data/xam/<mağaza>-log.txt faylına yazılır
+    RAW.mkdir(parents=True, exist_ok=True)
+    log, show = open(RAW / f"{o.magaza}-log.txt", "w", encoding="utf-8"), print
+
+    def print(*x):  # noqa: A001
+        show(*x, flush=True)
+        show(*x, file=log, flush=True)
     sys.exit(0 if Scanner(o.magaza, SITES[o.magaza], o.deqiqe, max(o.fasile, 1)).run(o.goster) else 1)

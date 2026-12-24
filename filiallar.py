@@ -7,7 +7,7 @@
 Nəticə data/magazalar.csv-yə yazılır. Mağazanın saytından ən azı 20 filial koordinatı alınmasa,
 həmin mağazanın köhnə siyahısı olduğu kimi qalır.
 """
-import argparse, csv, re, sys, urllib.error
+import argparse, csv, re, sys
 from pathlib import Path
 from urllib.robotparser import RobotFileParser
 from urllib.parse import urlsplit
@@ -110,8 +110,13 @@ def araz(page, bag):
 def collect(shop, ctx):
     url, bag = URL[shop], []
     s = urlsplit(url)
-    rp = RobotFileParser(f"{s.scheme}://{s.netloc}/robots.txt")
-    rp.read()
+    r = ctx.request.get(f"{s.scheme}://{s.netloc}/robots.txt")
+    rp = RobotFileParser()
+    if r.status in (401, 403, 429) or r.status >= 500:
+        print(f"{shop}: robots.txt {r.status} qaytardı, keçildi")
+        return []
+    rp.modified()
+    rp.parse(r.text().splitlines() if r.ok else [])
     if not rp.can_fetch("VybeBot", url):
         print(f"{shop}: robots.txt bu səhifəyə icazə vermir, keçildi")
         return []
@@ -153,7 +158,7 @@ def main():
         for shop in a.magaza or list(URL):
             try:
                 new = collect(shop, ctx)
-            except (Exception, urllib.error.URLError) as e:
+            except Exception as e:
                 print(f"{shop}: alınmadı ({str(e).splitlines()[0][:120]})")
                 continue
             rows = merge(rows, shop, new)
@@ -165,4 +170,11 @@ def main():
 
 
 if __name__ == "__main__":
+    LOG = F.parent / "xam" / "Filiallar-log.txt"
+    LOG.parent.mkdir(parents=True, exist_ok=True)
+    log, show = open(LOG, "w", encoding="utf-8"), print
+
+    def print(*x):  # noqa: A001
+        show(*x, flush=True)
+        show(*x, file=log, flush=True)
     sys.exit(main())

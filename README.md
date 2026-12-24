@@ -21,6 +21,11 @@ Repo Public olmalıdır: sayt təzə qiymətləri `data/data.json` faylından bi
 - `data/magazalar.csv`: filiallar; `deqiqlik` sütunu `deqiq` və ya `texmini`
 - `data/tercume.csv`: bütün mətnlər `az;ru;en` sütunlarında
 
+## İstifadəçilərin göndərdiyi barkodlar
+"VYBE-yə göndər" düyməsi məlumatı Netlify → Forms → `vybe-elave` bölməsinə yazır. Bir dəfə: Forms → **Enable form detection**, sonra yeni yayım.
+Yoxlanmış sətirlər `data/teklifler.csv`-yə salınır (`nov` = `barkod` və ya `mehsul`), növbəti yayımda hamıda işləyir.
+Netlify-dan yüklənən CSV-ni olduğu kimi repoya qoyma: repo açıqdır, faylda göndərənin IP ünvanı kimi məlumat ola bilər.
+
 ## Dillər
 Kodda mətn Azərbaycanca yazılır, tərcüməsi `data/tercume.csv`-dən gəlir. Sətri orada düzəlt və `build.py`-ni işə sal. `{n}` kimi işarələr hər sütunda qalmalıdır. Tərcüməsi olmayan mətn Azərbaycanca görünür. Məhsul adları və ünvanlar tərcümə olunmur.
 

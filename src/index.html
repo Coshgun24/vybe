@@ -46,6 +46,8 @@ nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stro
 .lng{display:flex;gap:2px;background:#f5f1ff;border-radius:10px;padding:3px}.lng button{min-height:36px;padding:0 10px;font-size:14px;background:none;color:#070a2b;border-radius:8px}.lng [aria-pressed=true]{background:#5518d8;color:#fff}
 @media(max-width:820px){.lng{margin-left:auto}.lng button{min-height:40px;min-width:42px}nav a{color:#fff}nav a[aria-current]{color:#070a2b}nav{position:fixed;inset:auto 0 0;z-index:9;background:var(--red);justify-content:space-around;padding:6px 6px max(6px,env(safe-area-inset-bottom))}nav a{flex:1;flex-direction:column;gap:2px;font-size:13px;padding:6px 2px}header .w{min-height:62px}}
 @media(min-width:821px){body{padding-bottom:0}}
+/* Netlify-ın pulsuz plan nişanı sağ aşağıda durur: menyu düymələri onun üstündə qalsın */
+@media(max-width:820px){body:has(#nl-badge-frame){padding-bottom:134px}body:has(#nl-badge-frame) nav{padding-bottom:62px}}
 </style>
 <header><div class="w">
 <a class="logo" href="#skan"><img src="logo.webp" alt="VYBE" width="98" height="53"></a>
@@ -96,6 +98,7 @@ nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stro
 </div></div>
 <div class="w two">
 <div class="stackv" id="listCol"><h2>Məhsullar</h2><div class="chips" id="cats"></div><ul class="plist" id="plist"></ul>
+<div class="note sendBox stackv" hidden></div>
 <details class="note" id="addBox"><summary><b>Məhsul və ya barkod əlavə et</b></summary>
 <div class="stackv" style="margin-top:12px">
 <label>Barkod<input id="aCode" inputmode="numeric" placeholder="Skan edəndə özü yazılır"></label>
@@ -128,7 +131,7 @@ nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stro
 <div class="stackv" style="max-width:560px;margin-top:18px;gap:10px"><input id="pq" type="search" placeholder="Məhsulu axtar: süd, yağ, Ariel…" aria-label="Qiymət üçün məhsul axtar" autocomplete="off"><select id="pSel" aria-label="Məhsul"></select><label style="display:flex;align-items:center;gap:10px;font-size:15px"><input type="checkbox" id="p2" style="width:20px;height:20px;min-height:20px;accent-color:var(--tag)" checked>Yalnız 2 və daha çox mağazada olanlar</label><p id="pCnt" class="sm mut" role="status"></p></div></div></div>
 <div class="w two" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))">
 <div class="stackv"><h2 id="pTitle"></h2><div class="pr" id="prices"></div><p id="pMiss" class="sm mut"></p>
-<details class="note"><summary><b>Mağazada gördüyün qiyməti əlavə et</b></summary><div class="row" style="margin-top:12px;align-items:end"><label style="flex:1 1 140px">Mağaza<select id="uShop"></select></label><label style="flex:1 1 100px">Qiymət, ₼<input id="uPrice" inputmode="decimal"></label><button class="pri" id="uGo">Əlavə et</button></div><p id="uMsg" class="sm" role="status"></p></details>
+<details class="note"><summary><b>Mağazada gördüyün qiyməti əlavə et</b></summary><div class="row" style="margin-top:12px;align-items:end"><label style="flex:1 1 140px">Mağaza<select id="uShop"></select></label><label style="flex:1 1 100px">Qiymət, ₼<input id="uPrice" inputmode="decimal"></label><button class="pri" id="uGo">Əlavə et</button></div><p id="uMsg" class="sm" role="status"></p></details><div class="note sendBox stackv" hidden></div>
 <p class="sm mut"><span id="stamp"></span> <span>Araz, Bravo və Bazarstore-un onlayn siyahılarından götürülüb. Filiala və endirimə görə dəyişir, almazdan əvvəl rəfdəki qiymətə bax.</span></p></div>
 <div class="stackv"><h2>Səbət hansı mağazada ucuzdur?</h2><input id="bq" type="search" placeholder="Səbət üçün məhsul axtar" aria-label="Səbət üçün məhsul axtar" autocomplete="off"><div class="row" style="flex-wrap:nowrap"><select id="bSel" aria-label="Səbətə məhsul seç"></select><button class="pri" id="bAdd" style="flex:none">Əlavə et</button></div><div class="basket" id="basket"></div><div class="stackv" id="bTotals"></div></div>
 </div></section>
@@ -187,6 +190,7 @@ nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stro
 <div class="ctl"><button class="ic" id="exB" aria-label="Əvvəlki hərəkət"></button><button class="ic" id="exP"></button><button class="ic" id="exX" aria-label="Növbəti hərəkət"></button><span class="sp"></span><button id="exV2" aria-pressed="false">Yavaş</button><button id="exA">Səs</button><button id="exF" aria-pressed="false">Tam ekran</button></div></div><p id="exD"></p><div class="ex" id="exL"></div><p id="exW" class="sm ok"></p><p class="sm mut"><span>Həftədə 3–4 gün, arada istirahət günü. Ağrı, sinə sıxılması və ya başgicəllənmə olsa, dərhal dayan.</span> <a id="yt" target="_blank" rel="noopener">Bu hərəkətin real videolarını YouTube-da axtar</a></p></div></div>
 <p class="sm mut">Kalori Mifflin–St Jeor düsturu ilə hesablanan təxmindir, həkim məsləhəti deyil. Hamiləlik, əmizdirmə, diabet, ürək və böyrək xəstəliyində əvvəlcə həkimə müraciət et. Hazır qidada allergeni həmişə etiketdən yoxla.</p></div>
 </section>
+<form name="vybe-elave" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden><input type="hidden" name="form-name" value="vybe-elave"><input name="bot-field"><input name="nov"><input name="barkod"><input name="mehsul_id"><input name="ad"><input name="tip"><input name="seker"><input name="doymus_yag"><input name="duz"><input name="magaza"><input name="qiymet"><textarea name="terkib"></textarea></form>
 </main>
 
 <script>
@@ -277,13 +281,30 @@ function analyse(t){t=low(t);const has=r=>r.test(t);
  const add=[...new Set((t.match(/(?:^|[^a-zа-я])[eе][- ]?\d{3}[a-z]?/g)||[]).map(x=>'E'+x.match(/\d{3}[a-z]?/)[0]))];
  return{al,add,palm:has(/palm|пальм/)?true:t.trim()?(has(/bitki yağ|vegetable (fat|oil)|растительн/)?null:false):null,trans:has(/hidrogenləş|hidrogenizə|hydrogenated|гидрогениз/),caf:has(/kofein|caffeine|кофеин/)?1:0,nova:add.length||has(/aromat|qlükoza|maltodekstrin|emulqator|flavour|glucose|глюкоз|ароматиз/)?4:null};
 }
-$('aGo').onclick=()=>{const n=$('aName').value.trim(),t=$('aIng').value.trim();if(!n||!t){$('aMsg').textContent='Ad və tərkibi yaz.';return}
+// EAN-8, UPC-A və EAN-13 yoxlama rəqəmi: səhv yazılan barkod tutulur
+const eanOk=c=>!/^(\d{8}|\d{12,13})$/.test(c)||(10-[...c.slice(0,-1)].reverse().reduce((s,x,i)=>s+x*(i%2?1:3),0)%10)%10===+c.at(-1);
+const prep=()=>P.forEach(p=>{if(p.an){Object.assign(p,analyse(p.ing||''));delete p.an}});prep();
+$('aGo').onclick=()=>{const n=$('aName').value.trim(),t=$('aIng').value.trim(),bc=$('aCode').value.trim();if(!n||!t){$('aMsg').textContent='Ad və tərkibi yaz.';return}if(bc&&(!/^\d{8,14}$/.test(bc)||!eanOk(bc))){$('aMsg').textContent='Barkod düzgün deyil, rəqəmləri yoxla.';return}
  const p={id:'m'+Date.now(),n,d:$('aKind').value==='d'?1:0,sug:num($('aSug').value),sat:num($('aSat').value),salt:num($('aSalt').value),...analyse(t),ing:t,src:'sən daxil etmisən',t:$('aKind').value==='d'?'icki':'qida',pr:{},c:$('aCode').value.trim()};
  p.unk=p.sug==null?1:0;if(p.unk)p.warn='Şəkər miqdarı yazılmayıb, ona görə faiz hesablanmadı.';
- P.push(p);save('mine',P.filter(x=>x.id[0]==='m'&&/^m\d/.test(x.id)||x.id.startsWith('off')));['aCode','aName','aIng','aSug','aSat','aSalt'].forEach(i=>$(i).value='');$('aMsg').textContent='';$('q').value='';fillSel();pick(p.id,1)};
+ P.push(p);save('mine',P.filter(x=>x.id[0]==='m'&&/^m\d/.test(x.id)||x.id.startsWith('off')));['aCode','aName','aIng','aSug','aSat','aSalt'].forEach(i=>$(i).value='');$('aMsg').textContent='';$('q').value='';fillSel();pick(p.id,1);drawSend()};
 
-$('aLinkGo').onclick=()=>{const c=$('aCode').value.trim();if(!/^\d{8,14}$/.test(c)){$('aMsg').textContent='Barkod 8–14 rəqəm olmalıdır.';return}
- const id=$('aLink').value;CODES[c]=id;save('codes',CODES);$('aCode').value='';$('aMsg').textContent='';msg('Barkod bağlandı: '+find(id).n);pick(id,1)};
+$('aLinkGo').onclick=()=>{const c=$('aCode').value.trim();if(!/^\d{8,14}$/.test(c)){$('aMsg').textContent='Barkod 8–14 rəqəm olmalıdır.';return}if(!eanOk(c)){$('aMsg').textContent='Barkod düzgün deyil, rəqəmləri yoxla.';return}
+ const id=$('aLink').value;CODES[c]=id;save('codes',CODES);$('aCode').value='';$('aMsg').textContent='';msg('Barkod bağlandı: '+find(id).n);pick(id,1);drawSend()};
+
+/* ---------- VYBE-yə göndər (Netlify Forms) ----------
+ Yalnız düyməyə basanda gedir. Sayt sahibi təsdiqləyəndən sonra data/teklifler.csv ilə hamıya açılır. */
+const sentK=()=>load('sent',[]);
+function unsent(){const L=[],S=new Set(sentK()),add=(k,o)=>{if(!S.has(k))L.push([k,o])};
+ Object.entries(CODES).forEach(([c,i])=>{const p=find(i);if(p&&!/^(m\d|off)/.test(i))add('b:'+c+':'+i,{nov:'barkod',barkod:c,mehsul_id:i,ad:p.n})});
+ Object.entries(UP).forEach(([i,o])=>{const p=find(i);if(p&&!/^(m\d|off)/.test(i))Object.entries(o).forEach(([m,v])=>{if(SHOPS.includes(m))add('q:'+i+':'+m+':'+v,{nov:'qiymet',mehsul_id:i,ad:p.n,magaza:m,qiymet:v})})});
+ P.filter(p=>/^m\d/.test(p.id)).forEach(p=>add('m:'+p.id,{nov:'mehsul',barkod:p.c,ad:p.n,tip:p.t,terkib:(p.ing||'').slice(0,3000),seker:p.sug,doymus_yag:p.sat,duz:p.salt}));
+ return L}
+let sendM='';
+function drawSend(){const n=unsent().length;document.querySelectorAll('.sendBox').forEach(b=>{b.hidden=!n&&!sendM;b.innerHTML=(n?`<p><b>${n} yeni məlumat əlavə etmisən</b></p><p class="sm">Göndərsən, yoxlanandan sonra hamıda görünəcək. Adın və yerin göndərilmir.</p><button class="pri" data-send="1">VYBE-yə göndər</button>`:'')+`<p class="sm" role="status">${sendM}</p>`})}
+async function sendAll(){const L=unsent().slice(0,25);if(!L.length)return;let ok=0;document.querySelectorAll('[data-send]').forEach(b=>b.disabled=true);
+ for(const[k,o]of L){try{const d=new URLSearchParams({'form-name':'vybe-elave','bot-field':''});for(const x in o)if(o[x]!=null&&o[x]!=='')d.set(x,o[x]);const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;save('sent',[...sentK(),k]);ok++}catch{break}}
+ sendM=ok===L.length?'Göndərildi, təşəkkür edirik!':ok?`${ok} məlumat göndərildi, qalanı alınmadı. Bir az sonra yenidən yoxla.`:'Göndərmək alınmadı. İnterneti yoxla və bir az sonra yenidən bas. Məlumat bu telefonda qalır.';drawSend()}
 $('expGo').onclick=()=>{const q=v=>{v=String(v??'');if(/^[=+\-@]/.test(v))v="'"+v;return'"'+v.replace(/"/g,'""')+'"'},L=[['nov','id','ad','barkod','magaza','qiymet','seker','doymus_yag','duz','terkib']];
  Object.entries(CODES).forEach(([c,i])=>L.push(['barkod',i,find(i)?.n,c]));Object.entries(UP).forEach(([i,o])=>Object.entries(o).forEach(([s,v])=>L.push(['qiymet',i,find(i)?.n,'',s,v])));
  P.filter(p=>/^(m\d|off)/.test(p.id)).forEach(p=>L.push(['mehsul',p.id,p.n,p.c,'','',p.sug,p.sat,p.salt,p.ing]));
@@ -295,7 +316,7 @@ const msg=t=>$('scanMsg').textContent=t;let zx,stream,reader,busy=0;
 const getZX=()=>window.ZXing?Promise.resolve():zx??=new Promise((r,j)=>{const s=document.createElement('script');s.src='zxing.min.js';s.onload=r;s.onerror=()=>{zx=null;j(Error('lib'))};document.head.append(s)});
 function stopCam(){try{reader?.reset()}catch{}stream?.getTracks().forEach(t=>t.stop());stream=reader=null;$('vid').srcObject=null;$('cam').hidden=true}
 async function code(c){
- c=c.trim();const p=find(CODES[c])||P.find(x=>x.c===c||x.c&&x.c.padStart(13,'0')===c.padStart(13,'0'));
+ c=c.trim();const p=find(CODES[c])||P.find(x=>x.c===c||x.c&&x.c.padStart(13,'0')===c.padStart(13,'0'))||find(DB.codes?.[c]);
  if(p){msg('Tapıldı: '+p.n);$('q').value='';pick(p.id,1);return}
  msg('Barkod '+c+' yerli bazada yoxdur, Open Food Facts-da axtarılır…');
  try{const r=await fetch('https://world.openfoodfacts.org/api/v2/product/'+encodeURIComponent(c)+'.json?product_type=all&fields=product_type,product_name,brands,quantity,ingredients_text,nutriments,nova_group,additives_tags,allergens_tags,ingredients_analysis_tags,categories_tags');
@@ -358,7 +379,7 @@ $('bAdd').onclick=()=>{const i=$('bSel').value;if(!i)return;bas[i]=(bas[i]||0)+1
 $('pq').oninput=()=>{fillP(1);drawPr()};$('p2').onchange=()=>{fillP(1);drawPr()};
 $('pSel').onchange=e=>{pcur=e.target.value;drawPr()};
 $('uShop').innerHTML=SHOPS.map(s=>`<option>${s}</option>`).join('');
-$('uGo').onclick=()=>{const v=num($('uPrice').value);if(!v){$('uMsg').textContent='Qiyməti rəqəmlə yaz, məs. 1,20';return}(UP[pcur]??={})[$('uShop').value]=v;save('prices',UP);$('uPrice').value='';$('uMsg').textContent='Əlavə olundu.';const b=$('bSel').value;fillSel();if(b)$('bSel').value=b;drawPr()};
+$('uGo').onclick=()=>{const v=num($('uPrice').value);if(!v){$('uMsg').textContent='Qiyməti rəqəmlə yaz, məs. 1,20';return}(UP[pcur]??={})[$('uShop').value]=v;save('prices',UP);$('uPrice').value='';$('uMsg').textContent='Əlavə olundu.';sendM='';drawSend();const b=$('bSel').value;fillSel();if(b)$('bSel').value=b;drawPr()};
 
 /* ---------- Mağazalar ---------- */
 const COL={Araz:'#2f8f1d',Bravo:'#1467b3',Bazarstore:'#a34e00'};
@@ -433,14 +454,14 @@ $('v-forma').addEventListener('input',()=>{prof={al:Object.keys(ALG).filter(k=>$
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.p)pick(d.p,1);if(d.more){lim+=200;drawList()}if(d.cat){cat=d.cat;lim=100;$('q').value='';drawList()}if(d.g){gk=d.g;drawG()}if(d.goprice){pcur=d.goprice;$('pq').value='';fillP();drawPr();location.hash='qiymet'}
  if(d.q){bas[d.q]=Math.max(0,(bas[d.q]||0)+ +d.d);save('bas',bas);const s=`[data-q="${CSS.escape(d.q)}"][data-d="${d.d}"]`;drawPr();document.querySelector(s)?.focus()}
- if(d.lang)setLang(d.lang);if(d.f){sf=d.f;sLim=8;drawS()}if(d.day){day=+d.day;drawM()}if(d.sw){const k=day+'-'+d.sw;swap[k]=(swap[k]||0)+1;drawM()}if(d.x)go(+d.x)});
+ if(d.lang)setLang(d.lang);if(d.send)sendAll();if(d.f){sf=d.f;sLim=8;drawS()}if(d.day){day=+d.day;drawM()}if(d.sw){const k=day+'-'+d.sw;swap[k]=(swap[k]||0)+1;drawM()}if(d.x)go(+d.x)});
 const V=['skan','qiymet','magazalar','forma'];
 function route(){let h=location.hash.slice(1);if(!V.includes(h))h='skan';V.forEach(v=>{$('v-'+v).classList.toggle('on',v===h);const a=document.querySelector(`nav a[href="#${v}"]`);v===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});if(h!=='skan')stopCam();if(h!=='forma')stopEx();scrollTo(0,0)}
 addEventListener('hashchange',route);
-fillSel();drawList();drawP();drawG();drawPr();drawS();calc();setLang(lang);route();requestAnimationFrame(loop);
+fillSel();drawList();drawP();drawG();drawPr();drawS();calc();drawSend();setLang(lang);route();requestAnimationFrame(loop);
 const stamp=()=>{const t=DB.time||'';$('stamp').textContent=t?'Qiymətlərin son yenilənməsi: '+(t.length>10?(d=>{const z=n=>String(n).padStart(2,'0');return z(d.getDate())+'.'+z(d.getMonth()+1)+'.'+d.getFullYear()+' '+z(d.getHours())+':'+z(d.getMinutes())})(new Date(t)):t.split('-').reverse().join('.'))+'.':''};stamp();
 // Təzə qiymətlər: yeni yayım gözləmədən GitHub-dakı fayldan
-const apply=d=>{if(!d?.products?.length||!(d.time>DB.time))return;const own=P.filter(p=>/^(m\d|off)/.test(p.id));P.splice(0,P.length,...d.products,...own);DB.time=d.time;if(d.stores?.length)ST=d.stores;if(d.videos)VID.splice(0,VID.length,...d.videos);fillSel();drawList();drawP();drawPr();drawS();stamp()};
+const apply=d=>{if(!d?.products?.length||!(d.time>DB.time))return;const own=P.filter(p=>/^(m\d|off)/.test(p.id));P.splice(0,P.length,...d.products,...own);prep();DB.time=d.time;DB.codes=d.codes||{};if(d.stores?.length)ST=d.stores;if(d.videos)VID.splice(0,VID.length,...d.videos);fillSel();drawList();drawP();drawPr();drawS();drawSend();stamp()};
 if(DB.url)(async()=>{let c;try{c=await caches.open('vybe-data');const o=await c.match(DB.url);if(o)apply(await o.json())}catch{}
  try{const r=await fetch(DB.url,{cache:'no-cache'});if(!r.ok)return;const k=r.clone();apply(await r.json());await c?.put(DB.url,k)}catch{}})();
 if(/^https?:$/.test(location.protocol)&&!/claude/.test(location.hostname)){

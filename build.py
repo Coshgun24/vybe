@@ -150,6 +150,42 @@ def add_scanned(products):
     return d["vaxt"]
 
 
+def add_suggestions(products):
+    """data/teklifler.csv: istifadəçilərin göndərdiyi və təsdiqlənmiş barkod və məhsullar. Səhv sətir keçilir, sayt dayanmır."""
+    codes = {}
+    if not (DATA / "teklifler.csv").exists():
+        return codes
+    ids = {p["id"] for p in products}
+    known = {p["c"].lstrip("0") for p in products if p.get("c")}
+    for line, r in rows("teklifler.csv"):
+        code, skip = r["barkod"], lambda why: print(f"DİQQƏT teklifler.csv, sətir {line}: {why}, keçildi")
+        if not any(r.values()):
+            continue
+        if not check_digit_ok(code):
+            skip(f"'{code}' barkodu səhvdir")
+        elif code.lstrip("0") in known:
+            skip(f"{code} artıq bazadadır")
+        elif r["nov"] == "barkod" and r["mehsul_id"] in ids:
+            codes[code] = r["mehsul_id"]
+            known.add(code.lstrip("0"))
+        elif r["nov"] == "mehsul" and r["ad"] and r["terkib"]:
+            try:
+                num = lambda k: number(r[k], f"teklifler.csv, sətir {line}, {k}")
+                p = {"id": "u" + code, "k": "Digər", "n": r["ad"], "c": code, "t": "icki" if r["tip"] == "icki" else "qida",
+                     "d": int(r["tip"] == "icki"), "sug": num("seker"), "sat": num("doymus_yag"), "salt": num("duz"),
+                     "ing": r["terkib"], "src": "VYBE istifadəçisi, etiketdən yazılıb", "palm": None, "pr": {}, "an": 1}
+            except SystemExit as e:
+                skip(str(e))
+                continue
+            if p["sug"] is None:
+                p["unk"] = 1
+            products.append(p)
+            known.add(code.lstrip("0"))
+        else:
+            skip("məlumat çatmır")
+    return codes
+
+
 def data_url():
     """GitHub-a bağlı Netlify yayımında təzə qiymətlərin ünvanı (açıq repo üçün)."""
     m = re.search(r"github\.com[/:]([\w.-]+)/([\w.-]+?)(?:\.git)?$", os.environ.get("REPOSITORY_URL", ""))
@@ -159,13 +195,14 @@ def data_url():
 def build():
     products, stores = load_products(), load_stores()
     stamp = add_scanned(products)
+    codes = add_suggestions(products)
     for p in products:                                  # boş sahələri at; 0 və "palma yoxdur" qalır
         for k in [k for k, v in p.items() if v in (None, "", []) or (v == 0 and k in ("d", "milk", "caf", "est", "fr", "risk"))]:
             if not (k == "palm" and p[k] is False):
                 del p[k]
         p.pop("dt", None)
     videos = sorted(f.stem for f in (SRC / "video").glob("*.mp4"))
-    payload = {"time": stamp, "products": products, "stores": stores, "shops": SHOPS, "videos": videos}
+    payload = {"time": stamp, "products": products, "stores": stores, "shops": SHOPS, "videos": videos, "codes": codes}
     pack = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
     (DATA / "data.json").write_text(pack(payload), encoding="utf-8")
     data = pack({**payload, "url": data_url()}).replace("<", "\\u003c")
