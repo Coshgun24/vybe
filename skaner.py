@@ -17,14 +17,8 @@ RAW = ROOT / "data" / "xam"
 SITES = {
     "Bravo": {
         "start": ["https://order.site/bravo-online/az/aze/baku/restaurant/bravo-online-hypermarket-20-yanvar-1003"],
+        "delay": 5,                         # sayt tez-tez sorğuda 429 qaytarır
         "category": r"/bravo-online-hypermarket-20-yanvar-1003/items/[^/?#]+$",
-    },
-    "Bazarstore": {
-        "start": ["https://bazarstore.az/" + s for s in (
-            "meyve-terevez", "et-toyuq-baliq", "sud-seher-yemeyi", "temel-qida", "tort-bismeler-corek")],
-        # menyudakı "Digər kateqoriyalar" siyahısından yeni bölmələr özü tapılır
-        "menu": "aside a[href], [role=complementary] a[href]",
-        "category": r"^https://bazarstore\.az/[a-z0-9%C-]+(\?.*)?$",
     },
     # Araz: menyu yalnız klikdən sonra açılır, ona görə bölmələr burada yazılıb. Səhifələmə: ?page=2, hər səhifədə 28 məhsul
     "Araz": {
@@ -41,7 +35,7 @@ SITES = {
 }
 SKIP = re.compile(r"tutun|siqaret|spirtli|alkoqollu|pive|serab|araq|viski|yeni-il|terea|ploom|cart|login|wishlist|contactus|kateqoriyalar", re.I)
 # Endirim karuselində bu mallar başqa bölmələrdə də çıxır
-ADULT = re.compile(r"\b(pivə|viski|araq|vodka|konyak|brendi|likör|tekila|şərab(?!\s*sirkə)|vermut|siqaret|tütün|nikotin|heets|terea|vape)", re.I)
+ADULT = re.compile(r"\b(pivə|viski|araq|vodka|konyak|brendi|likör|tekila|şərab(?!\s*sirkə)|vermut|siqaret|tütün|nikotin|heets|terea|vape|rakı|raki|captain morgan)|^rom\b", re.I)
 KEEP = re.compile(r"spirtsiz|alkoqolsuz", re.I)
 STOP = {401, 403, 429}
 
@@ -81,11 +75,12 @@ EXTRACT = r"""() => {
 
 
 def price_of(name, text):
-    """Kart mətnindən cari qiymət. Çəki ilə satılanda 1 kq qiyməti."""
+    """Kart mətnindən cari qiymət: ilk qiymət malın öz qiymətidir, sonrakı "0,52 ₼ / kq" yalnız vahid qiymətidir.
+    Mal çəki ilə satılırsa ("~5,70 ₼ ~300 g 18,99 ₼ / kq"), 1 kq qiyməti götürülür."""
     text = re.sub(r"-?\d+\s*%", " ", text.replace("\xa0", " "))
     num = r"(\d{1,4}[.,]\d{2})(?!\d)"
     f = lambda m: float(m.group(1).replace(",", "."))
-    if m := re.search(num + r"\s*(?:₼|AZN)?\s*/\s*k[gq]\b", text, re.I):
+    if "~" in text and (m := re.search(num + r"\s*(?:₼|AZN)?\s*/\s*k[gq]\b", text, re.I)):
         return f(m)
     m = re.search(num + r"\s*(?:₼|AZN)", text, re.I) or re.search(r"(?:₼|AZN)\s*" + num, text, re.I) or re.search(num, text)
     return f(m) if m else None
@@ -103,11 +98,12 @@ class Blocked(Exception):
 
 class Scanner:
     def __init__(self, shop, cfg, minutes, delay):
-        self.shop, self.cfg, self.delay = shop, cfg, delay
+        self.shop, self.cfg, self.delay = shop, cfg, max(delay, cfg.get("delay", 0))
         self.end = time.monotonic() + minutes * 60
         self.state_file, self.items_file = RAW / f"{shop}-veziyyet.json", RAW / f"{shop}.json"
         self.state = self.read(self.state_file, {})     # kateqoriya -> son baxış vaxtı
         self.items = self.read(self.items_file, {})     # məhsul ünvanı/adı -> {n, p, k, t, u}
+        self.items = {k: v for k, v in self.items.items() if not ADULT.search(v["n"] + " | " + v["k"])}
         if cfg.get("item"):
             self.items = {k: v for k, v in self.items.items() if re.search(cfg["item"], v["u"])}
             self.state = {k: v for k, v in self.state.items() if k.lstrip("~") in cfg["start"]}
@@ -204,7 +200,7 @@ class Scanner:
                 continue
             key = i["url"] or i["name"]
             old = self.items.get(key, {})
-            self.items[key] = {"n": i["name"], "p": p, "k": i["sub"] or (old.get("k", "") if i["promo"] else category), "t": self.now, "u": i["url"]}
+            self.items[key] = {"n": i["name"], "p": p, "k": i["sub"] or (old.get("k", "") if i["promo"] or not category else category), "t": self.now, "u": i["url"], "v": 2}
             n += 1
         return n
 
@@ -213,7 +209,7 @@ class Scanner:
         base, page_no = url, int(m[1]) if (m := re.search(r"[?&]page(?:number)?=(\d+)", resume)) else 1
         if not self.go(resume or url):
             return
-        # ən böyük səhifə ölçüsü (Bazarstore: "Göstər")
+        # ən böyük səhifə ölçüsü ("Göstər" menyusu)
         sizes = [h for h in self.page.eval_on_selector_all("a[href*='pagesize=']", "e=>e.map(x=>x.href)")
                  if "pagenumber" not in h and re.search(r"pagesize=(\d+)", h)]
         if sizes and not resume:
@@ -227,7 +223,7 @@ class Scanner:
             for l in self.links():
                 self.state.setdefault(l, "")
             # Bravo-da başlıq hər yerdə eynidir, bölmənin adı ünvandadır
-            n = self.store(data, url.rsplit("/", 1)[-1] if self.shop == "Bravo" else title)
+            n = self.store(data, title if self.shop != "Bravo" else "" if url in self.cfg["start"] else url.rsplit("/", 1)[-1])
             count += sum(not i["promo"] for i in data["items"])
             self.seen_now += n
             nxt = [h for h in self.page.eval_on_selector_all("a[href*='pagenumber='],a[href*='page=']", "e=>e.map(x=>x.href)")

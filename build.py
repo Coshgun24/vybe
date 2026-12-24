@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATA, SRC, DIST = ROOT / "data", ROOT / "src", ROOT / "dist"
-SHOPS = ["Araz", "Bravo", "Bazarstore"]
+SHOPS = ["Araz", "Bravo"]
 LANGS = ["ru", "en"]          # əsas dil az; yeni dil: tercume.csv-yə sütun, bura və src/dil.js-ə kod əlavə et
 KINDS = {"qida", "icki", "sud", "ingredient", "meiset"}
 ALLERGENS = {"sud", "qluten", "yumurta", "findiq", "yerfistigi", "soya", "baliq", "kunjut"}
