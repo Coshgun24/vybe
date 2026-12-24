@@ -1,4 +1,3 @@
 Bravo: 150 filial
-Bazarstore: robots.txt 403 qaytardı, keçildi
-Bazarstore: 0 filial, azdır: köhnə siyahı qaldı
-Araz: 0 filial, azdır: köhnə siyahı qaldı
+  Araz saytında: Express 134, Minimarket 139, Supermarket 192, Superstore 62
+Araz: 254 filial
