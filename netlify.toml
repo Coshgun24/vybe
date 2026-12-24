@@ -1,0 +1,5 @@
+[build]
+  command = "python3 build.py"
+  publish = "dist"
+  # Yalnız qiymətlər dəyişəndə yeni yayım etmə: sayt onları GitHub-dan özü oxuyur (kredit xərclənmir)
+  ignore = "test -n \"$CACHED_COMMIT_REF\" && test \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)data/xam' ':(exclude)data/qiymetler.json' ':(exclude)data/data.json'"

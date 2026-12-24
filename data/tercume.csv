@@ -1,0 +1,564 @@
+﻿az;ru;en
+Bölmələr;Разделы;Sections
+Tərkib;Состав;Contents
+Qiymət;Цены;Prices
+Yaxında;Рядом;Nearby
+Forma;Форма;Fitness
+Rəfdəki məhsulun içində nə var?;Что внутри продукта с полки?;What is really in this product?
+Barkodu skan et;Сканировать штрихкод;Scan barcode
+Şəkildən oxu;Из фото;Read from photo
+Barkod və ya məhsul adı;Штрихкод или название;Barcode or product name
+Bağla;Закрыть;Close
+Məhsullar;Продукты;Products
+Məhsul və ya barkod əlavə et;Добавить продукт или штрихкод;Add a product or barcode
+Barkod;Штрихкод;Barcode
+Skan edəndə özü yazılır;Заполнится при сканировании;Filled in when you scan
+Bu barkod hansı məhsuldur? Adını axtar;Какой это продукт? Найди по названию;Which product is this? Search by name
+Uyğun məhsul;Подходящий продукт;Matching product
+Barkodu bu məhsula bağla;Привязать штрихкод к продукту;Link barcode to this product
+Siyahıda yoxdursa, yeni qida məhsulu yaz:;Если его нет в списке, добавь новый продукт:;Not in the list? Add a new food product:
+Məhsulun adı;Название продукта;Product name
+Növü;Тип;Type
+Qida;Еда;Food
+İçki;Напиток;Drink
+Tərkib (etiketdən köçür);Состав (перепиши с этикетки);Ingredients (copy from the label)
+Məs: şəkər, palma yağı, buğda unu, E322...;Напр.: сахар, пальмовое масло, пшеничная мука, E322...;E.g. sugar, palm oil, wheat flour, E322...
+Şəkər, q/100;Сахар, г/100;Sugar, g/100
+Doymuş yağ;Насыщ. жиры;Saturated fat
+Duz;Соль;Salt
+Yoxla və yadda saxla;Проверить и сохранить;Check and save
+Topladığım məlumatı yüklə;Скачать мои данные;Download my data
+Bu telefonda əlavə etdiyin barkod, qiymət və məhsullar. Bu CSV faylı ilə əsas bazanı yeniləmək olar.;Штрихкоды, цены и продукты, добавленные на этом телефоне. Этим CSV-файлом можно обновить основную базу.;Barcodes, prices and products you added on this phone. This CSV file can be used to update the main database.
+CSV yüklə;Скачать CSV;Download CSV
+Telefona tətbiq kimi qoy;Установить как приложение;Install as an app
+"iPhone: Safari-də Paylaş, sonra ""Ana ekrana əlavə et"". Android: Chrome menyusunda ""Tətbiqi quraşdır"".";iPhone: в Safari «Поделиться», затем «На экран Домой». Android: в меню Chrome «Установить приложение».;"iPhone: in Safari tap Share, then ""Add to Home Screen"". Android: in the Chrome menu tap ""Install app""."
+Quraşdır;Установить;Install
+Etiketdə nə olar, nə olmaz;Что хорошо и что плохо на этикетке;What is fine and what is not on a label
+Eyni məhsul harada ucuzdur?;Где этот же товар дешевле?;Where is the same product cheaper?
+Məhsulu axtar: süd, yağ, Ariel…;Найди товар: süd, yağ, Ariel…;Search products: süd, yağ, Ariel…
+Qiymət üçün məhsul axtar;Поиск товара для сравнения цен;Search a product for prices
+Məhsul;Товар;Product
+Yalnız 2 və daha çox mağazada olanlar;Только товары из 2 и более магазинов;Only products sold in 2 or more shops
+Mağazada gördüyün qiyməti əlavə et;Добавить цену, увиденную в магазине;Add a price you saw in a shop
+Mağaza;Магазин;Shop
+Qiymət, ₼;Цена, ₼;Price, ₼
+Əlavə et;Добавить;Add
+Araz, Bravo və Bazarstore-un onlayn siyahılarından götürülüb. Filiala və endirimə görə dəyişir, almazdan əvvəl rəfdəki qiymətə bax.;Взято из онлайн-каталогов Araz, Bravo и Bazarstore. Цена зависит от филиала и скидок, перед покупкой смотри ценник на полке.;Taken from the online lists of Araz, Bravo and Bazarstore. Prices vary by branch and offer, so check the shelf price before you buy.
+Səbət hansı mağazada ucuzdur?;Где корзина дешевле?;Which shop has the cheapest basket?
+Səbət üçün məhsul axtar;Найти товар для корзины;Search products for the basket
+Səbətə məhsul seç;Выбери товар для корзины;Choose a product for the basket
+Ən yaxın mağazalar;Ближайшие магазины;Nearest shops
+Yerimi tap;Найти меня;Find me
+Harada olduğunu seç;Выбери, где ты;Choose where you are
+Mağazaların sənə görə istiqaməti və məsafəsi;Направление и расстояние до магазинов;Direction and distance to the shops
+Şimal yuxarıdadır. Bu, küçə xəritəsi deyil: nöqtələr istiqaməti və düz xətt məsafəsini göstərir.;Север сверху. Это не карта улиц: точки показывают направление и расстояние по прямой.;North is up. This is not a street map: dots show direction and straight-line distance.
+Yalnız indi açıq olanlar;Только открытые сейчас;Only open now
+Daha çox göstər;Показать ещё;Show more
+"≈ işarəsi: yer ünvana görə təxminidir, ""Yol"" düyməsi xəritədə ünvanı axtarır. İşarəsiz filialların yeri mağazanın öz məlumatındandır.";Знак ≈: место определено по адресу приблизительно, кнопка «Маршрут» ищет адрес на карте. Точки без знака взяты из данных самого магазина.;"≈ means the location is approximate, based on the address, and ""Route"" searches that address on the map. Unmarked locations come from the shop's own data."
+Yaxında filial çatmır?;Не хватает филиала рядом?;Is a nearby branch missing?
+OpenStreetMap-dan əlavə et;Добавить из OpenStreetMap;Add from OpenStreetMap
+Seçdiyin yerin koordinatı OpenStreetMap serverinə göndəriləcək.;Координаты выбранного места будут отправлены на сервер OpenStreetMap.;The coordinates of the chosen place will be sent to the OpenStreetMap server.
+Google Maps-da axtar:;Искать в Google Maps:;Search in Google Maps:
+Sənə uyğun dieta və məşq;Питание и тренировки для тебя;A diet and workout that suit you
+Cins;Пол;Sex
+Kişi;Мужской;Male
+Qadın;Женский;Female
+Yaş;Возраст;Age
+Boy, sm;Рост, см;Height, cm
+Çəki, kq;Вес, кг;Weight, kg
+Məqsəd;Цель;Goal
+Arıqlamaq;Похудеть;Lose weight
+Çəkini saxlamaq;Сохранить вес;Keep weight
+Kökəlmək;Набрать вес;Gain weight
+Gündəlik hərəkət;Активность;Daily activity
+Oturaq;Сидячий образ жизни;Sedentary
+Az aktiv;Низкая;Lightly active
+Orta aktiv;Средняя;Moderately active
+Çox aktiv;Высокая;Very active
+Allergenlər (skanerdə də xəbərdarlıq edəcək);Аллергены (сканер тоже будет предупреждать);Allergens (the scanner will warn you too)
+Qeyd: yemədiklərin, dərmanlar, xəstəlik, zədə;Заметка: что не ешь, лекарства, болезни, травмы;Notes: foods you avoid, medicines, illness, injuries
+Məs: banan yemirəm, dizim ağrıyır;Напр.: не ем бананы, болит колено;E.g. no bananas, my knee hurts
+Rəqəmlər nümunədir, öz məlumatını yaz. Hər şey yalnız bu cihazda saxlanılır.;Это пример, впиши свои данные. Всё хранится только на этом устройстве.;These numbers are examples, enter your own. Everything stays on this device.
+Menyu;Меню;Menu
+Məşq;Тренировка;Workout
+Hərəkətin animasiyası;Анимация упражнения;Exercise animation
+Əvvəlki hərəkət;Предыдущее упражнение;Previous exercise
+Növbəti hərəkət;Следующее упражнение;Next exercise
+Yavaş;Медленно;Slow
+Səs;Звук;Sound
+Tam ekran;Весь экран;Full screen
+Həftədə 3–4 gün, arada istirahət günü. Ağrı, sinə sıxılması və ya başgicəllənmə olsa, dərhal dayan.;3–4 дня в неделю, между ними день отдыха. При боли, давлении в груди или головокружении сразу остановись.;3–4 days a week with a rest day in between. Stop at once if you feel pain, chest tightness or dizziness.
+Bu hərəkətin real videolarını YouTube-da axtar;Найти видео этого упражнения на YouTube;Find real videos of this exercise on YouTube
+hərəkəti necə edilir;техника выполнения;how to do it properly
+Kalori Mifflin–St Jeor düsturu ilə hesablanan təxmindir, həkim məsləhəti deyil. Hamiləlik, əmizdirmə, diabet, ürək və böyrək xəstəliyində əvvəlcə həkimə müraciət et. Hazır qidada allergeni həmişə etiketdən yoxla.;Калории рассчитаны приблизительно по формуле Миффлина–Сан Жеора, это не совет врача. При беременности, кормлении грудью, диабете, болезнях сердца и почек сначала обратись к врачу. В готовой еде всегда проверяй аллергены по этикетке.;Calories are an estimate from the Mifflin–St Jeor formula, not medical advice. If you are pregnant, breastfeeding, or have diabetes, heart or kidney disease, see a doctor first. Always check the label of packaged food for allergens.
+Süd / laktoza;Молоко / лактоза;Milk / lactose
+Qluten (buğda);Глютен (пшеница);Gluten (wheat)
+Yumurta;Яйца;Eggs
+Fındıq, qoz, badam;Фундук, грецкий орех, миндаль;Hazelnut, walnut, almond
+Yer fıstığı;Арахис;Peanut
+Soya;Соя;Soya
+Balıq;Рыба;Fish
+Küncüt;Кунжут;Sesame
+Aşağı risk;Низкий риск;Low risk
+Orta risk;Средний риск;Medium risk
+Yüksək risk;Высокий риск;High risk
+Az;Мало;Little
+Məişət məhsulu, yeyilmir;Бытовая химия, не еда;Household product, not food
+Bitki yağı əsaslıdır, kərə yağı deyil;На растительных жирах, это не сливочное масло;Made from vegetable fat, not butter
+Yemək üçün əsas ərzaq, ölçü ilə işlət;Базовый продукт, используй в меру;Cooking staple, use in moderation
+Məlumat çatmır;Недостаточно данных;Not enough data
+Yaxşı seçim;Хороший выбор;Good choice
+Orta, ölçü ilə;Средне, в меру;Average, in moderation
+Zəif, nadir hallarda;Плохо, только изредка;Poor, only rarely
+Ölçü ilə;В меру;In moderation
+Olmaz;Нельзя;No
+Olar;Можно;Yes
+Seçdiyin allergen ola bilər;Может содержать твой аллерген;May contain your allergen
+Seçdiyin allergen var;Содержит твой аллерген;Contains your allergen
+Uyğun deyil;Не подходит;Not suitable
+Yaş həddi {a};Возрастное ограничение {a};Age limit {a}
+Uşaq növü seç;Выбери детский вариант;Choose a children's version
+Yalnız böyüklə;Только со взрослым;Only with an adult
+Əl dəyməsin;Не давать в руки;Keep out of reach
+Kilidli yerdə saxla;Хранить под замком;Store locked away
+Böyüyün nəzarəti ilə;Под присмотром взрослых;With adult supervision
+Gözə dəyməsin;Беречь глаза;Keep away from eyes
+Əlçatmaz yerdə saxla;Хранить в недоступном месте;Store out of reach
+Təyinatı üzrə;По назначению;As intended
+Udmasın;Чтобы не проглотил;Must not swallow
+Vermə;Не давать;Do not give
+Tövsiyə olunmur;Не рекомендуется;Not recommended
+Bitki yağı əsaslıdır;На растительных жирах;Made from vegetable fat
+Həkimlə məsləhətləş;Посоветуйся с врачом;Ask a doctor
+Yüksək minerallı su;Высокоминеральная вода;High-mineral water
+Əlavə şəkər;Добавленный сахар;Added sugar
+Çox az;Очень мало;Very little
+Əlavə etmə;Не добавлять;Do not add
+Duz böyrəyi yükləyir;Соль нагружает почки;Salt strains the kidneys
+Yeməkdə olar;В блюдах можно;Fine in cooked food
+Kofein və çox şəkər;Кофеин и много сахара;Caffeine and a lot of sugar
+Kofein var;Содержит кофеин;Contains caffeine
+Bilinmir;Неизвестно;Unknown
+Etiketi yoxla;Проверь этикетку;Check the label
+Nadir hallarda;Изредка;Rarely
+Az və açıq;Немного и некрепкий;A little, weak
+Şəkər çoxdur;Много сахара;High in sugar
+Az miqdarda;Понемногу;Small amounts
+Hidrogenləşmiş yağ;Гидрогенизированный жир;Hydrogenated fat
+Duz çoxdur;Много соли;High in salt
+Palma yağı var;Есть пальмовое масло;Contains palm oil
+Etiketdə bitki yağı yoxdursa;Если на этикетке нет растительных жиров;If the label lists no vegetable fat
+Şəkər və duz həddən aşağıdır;Сахар и соль ниже порога;Sugar and salt are below the limit
+Hamısı;Все;All
+Mənim əlavələrim;Мои продукты;My additions
+Digər;Другое;Other
+Taxıl, makaron, çörək;Крупы, макароны, хлеб;Grains, pasta, bread
+Su, içki;Вода, напитки;Water, drinks
+Süd məhsulları;Молочные продукты;Dairy
+Yağ, şəkər, duz;Масло, сахар, соль;Oil, sugar, salt
+Meyvə, tərəvəz, ət;Фрукты, овощи, мясо;Fruit, vegetables, meat
+Ev təmizliyi;Уборка дома;Household cleaning
+Şirniyyat;Сладости;Sweets
+Kərə yağı, spred;Сливочное масло, спред;Butter, spreads
+Çay, qəhvə;Чай, кофе;Tea, coffee
+Gigiyena;Гигиена;Personal care
+Kağız, salfet;Бумага, салфетки;Paper, wipes
+Daha çox göstər ({n});Показать ещё ({n});Show more ({n})
+Siyahıda yoxdur. Barkodun rəqəmlərini tam yazıb Enter bas və ya məhsulu aşağıda əlavə et.;В списке нет. Введи все цифры штрихкода и нажми Enter или добавь продукт ниже.;Not in the list. Type the full barcode and press Enter, or add the product below.
+Palma yağı yoxdur;Без пальмового масла;No palm oil
+Palma yağı: etiketdən yoxla;Пальмовое масло: проверь по этикетке;Palm oil: check the label
+Udulubsa və ya gözə dəyibsə: qusdurma, gözü su ilə yu, 103 və ya 112-yə zəng et, etiketi göstər.;Если проглотили или попало в глаза: не вызывай рвоту, промой глаза водой, звони 103 или 112, покажи этикетку.;If swallowed or in the eyes: do not induce vomiting, rinse the eyes with water, call 103 or 112 and show the label.
+Hidrogenləşmiş yağ var, trans yağ ola bilər;Есть гидрогенизированный жир, возможны трансжиры;Contains hydrogenated fat, may contain trans fat
+Yüksək dərəcədə emal olunmuş məhsul (NOVA 4);Ультрапереработанный продукт (NOVA 4);Ultra-processed product (NOVA 4)
+Qatqılar: {r};Добавки: {r};Additives: {r}
+Sənin allergenin ola bilər: {a};Возможен твой аллерген: {a};May contain your allergen: {a}
+Sənin allergenin var: {a};Есть твой аллерген: {a};Contains your allergen: {a}
+Ola biləcək allergenlər: {a};Возможные аллергены: {a};Possible allergens: {a}
+Tərkibindəki allergenlər: {a};Аллергены в составе: {a};Allergens in the ingredients: {a}
+Allergenlər etiketdən təsdiqlənməyib, özün yoxla;Аллергены не подтверждены по этикетке, проверь сам;Allergens are not confirmed from the label, check yourself
+Tanınan allergen tapılmadı, etiketi də yoxla;Известных аллергенов не найдено, проверь и этикетку;No known allergens found, check the label too
+Barkod {n};Штрихкод {n};Barcode {n}
+Uşaq olan evdə;В доме с детьми;In a home with children
+Uşağa vermək olar?;Можно ли ребёнку?;Is it OK for children?
+{n} yaş;{n} лет;{n} years
+100 q-da;На 100 г;Per 100 g
+100 ml-da;На 100 мл;Per 100 ml
+Şəkər;Сахар;Sugar
+Enerji {n} kkal;Энергия {n} ккал;Energy {n} kcal
+zülal {n} q;белки {n} г;protein {n} g
+Tərkib:;Состав:;Ingredients:
+məlumat yoxdur;нет данных;no data
+Mənbə: {a}. Rəqəmlər konkret etiketdən deyil, ona görə faizin qarşısında ~ var. Tərkib ölkəyə görə dəyişə bilər.;Источник: {a}. Цифры не с конкретной этикетки, поэтому перед процентом стоит ~. Состав может отличаться в разных странах.;Source: {a}. The figures are not from the actual label, which is why there is a ~ before the percentage. Ingredients can differ by country.
+Mənbə: {a}. Tərkib ölkəyə görə dəyişə bilər.;Источник: {a}. Состав может отличаться в разных странах.;Source: {a}. Ingredients can differ by country.
+məlum deyil;неизвестен;unknown
+sən daxil etmisən;введено тобой;entered by you
+yalnız mağaza siyahısı;только каталог магазина;shop list only
+Növ üzrə orta dəyərlər;Средние значения по типу продукта;Average values for this type
+Məhsul növü üzrə ümumi xəbərdarlıq;Общее предупреждение для этого типа;General warning for this type
+yalnız ad;только название;name only
+Şəkərsiz dəmlənmiş çay üçün;Для чая без сахара;For brewed tea without sugar
+CVS, ABŞ etiketi. Bakıda satılan versiya fərqli ola bilər;CVS, этикетка США. Версия, продаваемая в Баку, может отличаться;CVS, US label. The version sold in Baku may differ
+Qiymətləri göstər;Показать цены;Show prices
+Bal necə hesablanır?;Как считается балл?;How is the score calculated?
+100-dən başlayır. Şəkərə görə 35-ə qədər (içkidə 55), doymuş yağa görə 20, duza görə 25, şirinləşdiricili içkiyə görə 30, palma yağına görə 10, yüksək emala görə 12, qatqılara görə 8-ə qədər, kofeinə görə 5 bal çıxılır. Meyvə-tərəvəzin və südün öz şəkəri sayılmır. Yağ, şəkər, duz və un faiz almır, məişət məhsulu isə risk dərəcəsi alır. ~ işarəsi: hesab etiketdən yox, məhsul növünün orta dəyərindən aparılıb. Bu, qida dəyəri balıdır, laboratoriya keyfiyyət yoxlaması deyil. 1 yaşdan kiçiklər və xüsusi pəhriz üçün pediatra müraciət et.;Отсчёт от 100. Вычитается: за сахар до 35 (в напитках 55), за насыщенные жиры до 20, за соль до 25, за напиток с подсластителями 30, за пальмовое масло 10, за глубокую переработку 12, за добавки до 8, за кофеин 5 баллов. Собственный сахар фруктов, овощей и молока не учитывается. Масло, сахар, соль и мука процент не получают, бытовая химия получает уровень риска. Знак ~: расчёт по средним значениям типа, а не по этикетке. Это балл пищевой ценности, а не лабораторная проверка качества. Для детей до 1 года и при особой диете обратись к педиатру.;Starts at 100. Points taken off: up to 35 for sugar (55 for drinks), up to 20 for saturated fat, up to 25 for salt, 30 for sweetened diet drinks, 10 for palm oil, 12 for heavy processing, up to 8 for additives and 5 for caffeine. Natural sugar in fruit, vegetables and milk is not counted. Oil, sugar, salt and flour get no percentage, and household products get a risk level. ~ means the score uses averages for the type, not the label. This is a nutrition score, not a laboratory quality test. For babies under 1 and special diets, ask a paediatrician.
+Ad və tərkibi yaz.;Впиши название и состав.;Enter a name and ingredients.
+Şəkər miqdarı yazılmayıb, ona görə faiz hesablanmadı.;Количество сахара не указано, поэтому процент не рассчитан.;No sugar amount given, so no percentage was calculated.
+Barkod 8–14 rəqəm olmalıdır.;Штрихкод должен состоять из 8–14 цифр.;A barcode must have 8–14 digits.
+Barkod bağlandı: {r};Штрихкод привязан: {r};Barcode linked: {r}
+Hələ heç nə əlavə etməmisən.;Ты ещё ничего не добавил.;You have not added anything yet.
+{n} sətir hazırlandı.;Подготовлено строк: {n}.;{n} rows prepared.
+Tapıldı: {r};Найдено: {r};Found: {r}
+Barkod {n} yerli bazada yoxdur, Open Food Facts-da axtarılır…;Штрихкода {n} нет в базе, ищу в Open Food Facts…;Barcode {n} is not in our database, searching Open Food Facts…
+Adsız məhsul;Продукт без названия;Unnamed product
+MCI/MI konservantları allergiya yarada bilər.;Консерванты MCI/MI могут вызвать аллергию.;MCI/MI preservatives can cause allergy.
+Sulfat əsaslı köpükləndirici var, həssas dərini qurudur.;Содержит сульфатный пенообразователь, сушит чувствительную кожу.;Contains sulphate foaming agents, which dry sensitive skin.
+Paraben konservantı var.;Содержит парабены.;Contains paraben preservatives.
+Ətir var, həssas dəridə diqqətli ol.;Содержит отдушку, осторожно при чувствительной коже.;Contains fragrance, take care with sensitive skin.
+Xlorlu ağardıcıdır: turşu və ammonyakla qarışdırma.;Хлорный отбеливатель: не смешивай с кислотой и аммиаком.;Chlorine bleach: never mix with acid or ammonia.
+Bazada tərkib yoxdur, etiketdəki xəbərdarlıqları oxu.;В базе нет состава, читай предупреждения на этикетке.;No ingredients in the database, read the warnings on the label.
+Bazada qida dəyəri tam deyil, faiz hesablanmadı.;В базе неполная пищевая ценность, процент не рассчитан.;Nutrition data is incomplete, so no percentage was calculated.
+Barkod {n} heç bir bazada yoxdur. Tərkibi etiketdən özün əlavə et.;Штрихкода {n} нет ни в одной базе. Добавь состав с этикетки сам.;Barcode {n} is not in any database. Add the ingredients from the label yourself.
+Barkod oxundu: {n}. Buradan onlayn bazaya çıxış yoxdur. Tərkibi etiketdən əlavə et.;Штрихкод прочитан: {n}. Отсюда нет доступа к онлайн-базе. Добавь состав с этикетки.;Barcode read: {n}. The online database cannot be reached from here. Add the ingredients from the label.
+Kamera açılır…;Камера открывается…;Opening the camera…
+Barkodu sarı xəttin üstünə gətir.;Наведи жёлтую линию на штрихкод.;Line the barcode up with the yellow line.
+Skaner kitabxanası yüklənmədi, internet bağlantısını yoxla.;Сканер не загрузился, проверь интернет.;The scanner did not load, check your internet connection.
+"Kamera burada açılmadı. ""Şəkildən oxu"" ilə barkodun şəklini çək və ya rəqəmləri yaz.";Камера здесь не открылась. Сфотографируй штрихкод через «Из фото» или введи цифры.;"The camera did not open here. Use ""Read from photo"" or type the digits."
+Şəkil oxunur…;Читаю фото…;Reading the photo…
+Barkod oxunmadı. Yaxından, düz və işıqlı şəkil çək.;Штрихкод не прочитан. Сними ближе, ровно и при хорошем свете.;Could not read the barcode. Take a close, straight and well-lit photo.
+Diqqət et;Осторожно;Take care
+Xama;Сметана;Sour cream
+Süd, qatıq;Молоко, катык;Milk, yoghurt
+Pendir;Сыр;Cheese
+Şirə, içki;Соки, напитки;Juice, drinks
+Kolbasa;Колбаса;Sausage
+Yuyucu, ağardıcı;Моющие, отбеливатели;Detergent, bleach
+Şampun, pasta;Шампунь, паста;Shampoo, toothpaste
+Peçenye, vafli;Печенье, вафли;Biscuits, wafers
+Qaymaq (normallaşdırılmış);Сливки (нормализованные);Cream (standardised)
+Süd turşusu mayası;Молочнокислая закваска;Lactic starter culture
+"Adında ""xama"" yazılması";В названии написано «сметана»;"The name says ""sour cream"" (""xama"")"
+Nişasta, pektin, quar (E412);Крахмал, пектин, гуар (E412);Starch, pectin, guar (E412)
+"""Xama məhsulu"" yazısı";Надпись «сметанный продукт»;"Labelled ""sour cream product"""
+Uzun saxlama müddəti;Долгий срок хранения;Long shelf life
+Palma və ya bitki yağı;Пальмовое или растительное масло;Palm or vegetable oil
+"""Süd yağı əvəzedicisi""";«Заменитель молочного жира»;"""Milk fat substitute"""
+Süd;Молоко;Milk
+Canlı maya;Живая закваска;Live culture
+Pasterizə olunmuş;Пастеризовано;Pasteurised
+Süd tozu, bərpa olunmuş süd;Сухое, восстановленное молоко;Milk powder, reconstituted milk
+Nişasta, jelatin;Крахмал, желатин;Starch, gelatine
+Meyvəli növdə əlavə şəkər;Добавленный сахар во фруктовых видах;Added sugar in fruit versions
+Bitki yağı;Растительный жир;Vegetable fat
+1 yaşa qədər uşağa içki kimi inək südü;Коровье молоко как питьё детям до 1 года;Cow's milk as a drink for babies under 1
+Uşağa pasterizə olunmamış çiy süd;Непастеризованное сырое молоко детям;Raw unpasteurised milk for children
+Süd, maya, duz;Молоко, закваска, соль;Milk, culture, salt
+Mikrob mənşəli ferment;Фермент микробного происхождения;Microbial rennet
+Əridici duzlar E339, E450, E452;Соли-плавители E339, E450, E452;Emulsifying salts E339, E450, E452
+Duz 100 q-da 1,5 q-dan çox;Соли больше 1,5 г на 100 г;More than 1.5 g salt per 100 g
+"""Pendir məhsulu""nda bitki yağı";Растительный жир в «сырном продукте»;"Vegetable fat in ""cheese product"""
+Palma yağı;Пальмовое масло;Palm oil
+100% şirə (az miqdarda);100% сок (понемногу);100% juice (small amounts)
+Su, şəkərsiz kompot;Вода, компот без сахара;Water, unsweetened compote
+Nektar: şirə az, şəkər əlavə;Нектар: мало сока, добавлен сахар;Nectar: little juice, added sugar
+Şirinləşdiricilər E950, E951, E955;Подсластители E950, E951, E955;Sweeteners E950, E951, E955
+Uşağa kofeinli və enerji içkiləri;Кофеиновые и энергетические напитки детям;Caffeinated and energy drinks for children
+100 ml-də 11 q-dan çox şəkər;Больше 11 г сахара на 100 мл;More than 11 g sugar per 100 ml
+Ət birinci yerdə;Мясо на первом месте;Meat listed first
+Qısa tərkib;Короткий состав;Short ingredient list
+Soya zülalı, nişasta;Соевый белок, крахмал;Soya protein, starch
+Fosfatlar E450–E452;Фосфаты E450–E452;Phosphates E450–E452
+Mexaniki ayrılmış ət birinci yerdə;Мясо механической обвалки на первом месте;Mechanically separated meat listed first
+Uşağa tez-tez nitritli (E250) məhsul;Частые продукты с нитритом (E250) детям;Frequent nitrite (E250) products for children
+Ətirsiz, uşaq paltarı üçün növ;Без отдушек, для детской одежды;Fragrance-free, for baby clothes
+Düzgün doza, əlavə yaxalama;Правильная доза, дополнительное полоскание;Correct dose, extra rinse
+Ətir, optik ağardıcı;Отдушка, оптический отбеливатель;Fragrance, optical brighteners
+Kapsul: uşaq konfet sanır;Капсулы: ребёнок принимает за конфету;Capsules: children mistake them for sweets
+Ağardıcını sirkə və ya turşu ilə qarışdırmaq;Смешивать отбеливатель с уксусом или кислотой;Mixing bleach with vinegar or acid
+İçki şüşəsinə boşaltmaq;Переливать в бутылку из-под напитка;Pouring it into a drinks bottle
+Göz yandırmayan uşaq şampunu;Детский шампунь без слёз;Tear-free children's shampoo
+Yaşa uyğun flüorlu pasta;Паста с фтором по возрасту;Fluoride toothpaste suited to age
+Sulfatlar: quru dəridə;Сульфаты: при сухой коже;Sulphates: on dry skin
+Ətir (parfum), MCI/MI;Отдушка (parfum), MCI/MI;Fragrance (parfum), MCI/MI
+Uşağın pastanı udması;Проглатывание пасты ребёнком;Children swallowing toothpaste
+Yuyulmayan kremdə MCI/MI;MCI/MI в несмываемом креме;MCI/MI in leave-on cream
+Kərə yağı;Сливочное масло;Butter
+Tam taxıllı un;Цельнозерновая мука;Wholegrain flour
+Qlükoza-fruktoza şərbəti;Глюкозно-фруктозный сироп;Glucose-fructose syrup
+Aromatizatorlar;Ароматизаторы;Flavourings
+Palma yağı birinci üçlükdə;Пальмовое масло в первой тройке;Palm oil among the first three
+Marqarin, hidrogenləşmiş yağ;Маргарин, гидрогенизированный жир;Margarine, hydrogenated fat
+{n} məhsul;Товаров: {n};{n} products
+Tapılmadı. Filtri söndür və ya başqa söz yaz.;Не найдено. Отключи фильтр или введи другое слово.;Nothing found. Turn off the filter or try another word.
+{n} məhsul, ilk 300-ü göstərilir: axtarışdan istifadə et;Товаров: {n}, показаны первые 300: используй поиск;{n} products, first 300 shown: use search
+Tapılmadı;Не найдено;Nothing found
+{r}: qiymət yoxdur;{r}: нет цены;{r}: no price
+{r}: qiymət eynidir;{r}: цена одинаковая;{r}: same price
+{r}: yalnız {c};{r}: только {c};{r}: only {c}
+{r} {n} ₼ ucuzdur;{r}: дешевле на {n} ₼;{r} is {n} ₼ cheaper
+(səndən);(от тебя);(from you)
+ucuzlaşıb, əvvəl {n} ₼;подешевело, было {n} ₼;price down, was {n} ₼
+bahalaşıb, əvvəl {n} ₼;подорожало, было {n} ₼;price up, was {n} ₼
+Qiymət tapılmadı: {r}.;Нет цены: {r}.;No price found: {r}.
+{r}: azalt;{r}: меньше;{r}: fewer
+{r}: artır;{r}: больше;{r}: more
+Zolaq səbətdəki neçə məhsulun qiymətinin məlum olduğunu göstərir. Cəm yalnız həmin məhsullar üçündür.;Полоса показывает, для скольких товаров корзины известна цена. Сумма только за эти товары.;The bar shows how many basket items have a known price. The total covers only those items.
+Səbət boşdur. Yuxarıdan məhsul seçib əlavə et.;Корзина пуста. Выбери товар выше и добавь.;The basket is empty. Choose a product above and add it.
+Qiyməti rəqəmlə yaz, məs. 1,20;Введи цену цифрами, напр. 1,20;Enter the price in digits, e.g. 1.20
+Əlavə olundu.;Добавлено.;Added.
+Qiymətlərin son yenilənməsi: {n};Цены обновлены: {n};Prices last updated: {n}
+Qiymətlərin son yenilənməsi: {n} {m};Цены обновлены: {n} {m};Prices last updated: {n} {m}
+Mənim yerim;Моё место;My location
+28 May;28 Мая;28 May
+20 Yanvar;20 Января;20 Yanvar
+Azadlıq prospekti;Азадлыг проспекти;Azadliq Avenue
+Badamdar;Бадамдар;Badamdar
+Bakıxanov;Бакиханов;Bakikhanov
+Dərnəgül;Дарнагюль;Darnagul
+Elmlər Akademiyası;Эльмляр Академиясы;Elmler Akademiyasi
+Əhmədli;Ахмедлы;Ahmadli
+Gənclik;Гянджлик;Ganjlik
+Həzi Aslanov;Ази Асланов;Hazi Aslanov
+Hövsan;Говсаны;Hovsan
+İçərişəhər;Ичеришехер;Icherisheher
+İnşaatçılar;Иншаатчылар;Inshaatchilar
+Koroğlu;Кёроглу;Koroglu
+Memar Əcəmi;Мемар Аджеми;Memar Ajami
+Neftçilər;Нефтчиляр;Neftchilar
+Nərimanov;Нариманов;Narimanov
+Qara Qarayev;Кара Караев;Gara Garayev
+Sahil;Сахил;Sahil
+Xalqlar Dostluğu;Халглар Достлугу;Khalglar Dostlugu
+Xətai;Хатаи;Khatai
+Yasamal;Ясамал;Yasamal
+Yeni Günəşli;Новые Гюнешли;Yeni Guneshli
+Buzovna, Mərdəkan;Бузовна, Мардакян;Buzovna, Mardakan
+Lökbatan;Локбатан;Lokbatan
+Masazır;Масазыр;Masazir
+Maştağa;Маштага;Mashtaga
+Sabunçu;Сабунчу;Sabunchu
+Şüvəlan;Шувелан;Shuvalan
+Xırdalan;Хырдалан;Khirdalan
+Sumqayıt;Сумгаит;Sumgait
+Gəncə;Гянджа;Ganja
+İş saatı məlum deyil;Часы работы неизвестны;Opening hours unknown
+24 saat açıqdır;Открыто круглосуточно;Open 24 hours
+Açıqdır, {n}-dək;Открыто до {n};Open until {n}
+Bağlıdır, {n}-da açılır;Закрыто, откроется в {n};Closed, opens at {n}
+{n} km;{n} км;{n} km
+{n} m;{n} м;{n} m
+Yol;Маршрут;Route
+Bu şərtlərlə filial tapılmadı.;Филиалов с такими условиями нет.;No branches match these filters.
+Yer məlumatı burada açıq deyil. Siyahıdan ən yaxın rayonu seç.;Геолокация здесь недоступна. Выбери ближайший район из списка.;Location is not available here. Choose the nearest area from the list.
+Yerin axtarılır…;Определяю место…;Finding your location…
+Yerin tapıldı (dəqiqlik təxminən {n} m).;Место найдено (точность около {n} м).;Location found (accurate to about {n} m).
+Yüklənir…;Загрузка…;Loading…
+{n} yeni filial əlavə olundu. © OpenStreetMap iştirakçıları;Добавлено новых филиалов: {n}. © участники OpenStreetMap;{n} new branches added. © OpenStreetMap contributors
+6 km ətrafda siyahıda olmayan filial tapılmadı.;В радиусе 6 км новых филиалов не найдено.;No missing branches found within 6 km.
+OpenStreetMap-a çıxış alınmadı. Sonra yenidən yoxla.;Нет связи с OpenStreetMap. Попробуй позже.;OpenStreetMap could not be reached. Try again later.
+yulaf (quru);овсянка (сухая);oats (dry)
+süd 1,5%;молоко 1,5%;milk 1.5%
+alma;яблоко;apple
+yumurta;яйцо;egg
+pomidor;помидор;tomato
+xiyar;огурец;cucumber
+tam taxıl çörəyi;цельнозерновой хлеб;wholegrain bread
+ağ pendir;белый сыр;white cheese
+qarabaşaq (quru);гречка (сухая);buckwheat (dry)
+toyuq filesi (çiy);куриное филе (сырое);chicken fillet (raw)
+yağsız mal əti (çiy);постная говядина (сырая);lean beef (raw)
+balıq filesi (çiy);рыбное филе (сырое);fish fillet (raw)
+düyü (quru);рис (сухой);rice (dry)
+mərci (quru);чечевица (сухая);lentils (dry)
+noxud (quru);нут (сухой);chickpeas (dry)
+kartof;картофель;potato
+mövsüm salatı;сезонный салат;seasonal salad
+zeytun yağı;оливковое масло;olive oil
+qatıq;катык;plain yoghurt
+kəsmik 5%;творог 5%;cottage cheese 5%
+banan;банан;banana
+qoz;грецкий орех;walnuts
+xurma;финики;dates
+hinduşka filesi (çiy);филе индейки (сырое);turkey fillet (raw)
+nar;гранат;pomegranate
+lobya (quru);фасоль (сухая);beans (dry)
+qarğıdalı yarması (quru);кукурузная крупа (сухая);corn grits (dry)
+{a} {n} q;{a} {n} г;{a} {n} g
+{n} kkal;{n} ккал;{n} kcal
+Yulaf sıyığı, alma ilə;Овсянка с яблоком;Oat porridge with apple
+Pomidor-yumurta;Яичница с помидорами;Eggs with tomatoes
+Pendir, xiyar, çörək;Сыр, огурец, хлеб;Cheese, cucumber, bread
+Kəsmik və banan;Творог и банан;Cottage cheese and banana
+Qarabaşaq sıyığı, nar ilə;Гречневая каша с гранатом;Buckwheat porridge with pomegranate
+Qarğıdalı sıyığı, banan ilə;Кукурузная каша с бананом;Corn porridge with banana
+Toyuq, qarabaşaq, salat;Курица, гречка, салат;Chicken, buckwheat, salad
+Mərci şorbası, çörək;Чечевичный суп, хлеб;Lentil soup, bread
+Balıq, düyü, salat;Рыба, рис, салат;Fish, rice, salad
+Mal əti, kartof, salat;Говядина, картофель, салат;Beef, potatoes, salad
+Noxudlu düyü;Рис с нутом;Rice with chickpeas
+Hinduşka, düyü, pomidor;Индейка, рис, помидор;Turkey, rice, tomato
+Lobya, salat;Фасоль, салат;Beans, salad
+Toyuq, bişmiş kartof;Курица, запечённый картофель;Chicken, baked potato
+Balıq, kartof;Рыба, картофель;Fish, potatoes
+Hinduşka, qarabaşaq;Индейка, гречка;Turkey, buckwheat
+Mal əti, tərəvəz, düyü;Говядина, овощи, рис;Beef, vegetables, rice
+Omlet, salat;Омлет, салат;Omelette, salad
+Qatıq və qoz;Катык с орехами;Yoghurt and walnuts
+Alma və qoz;Яблоко и орехи;Apple and walnuts
+Banan;Банан;Banana
+Nar;Гранат;Pomegranate
+Xurma və süd;Финики и молоко;Dates and milk
+Alma və xurma;Яблоко и финики;Apple and dates
+Səhər;Завтрак;Breakfast
+Nahar;Обед;Lunch
+Şam;Ужин;Dinner
+Qəlyanaltı;Перекус;Snack
+B.e.;Пн;Mon
+Ç.a.;Вт;Tue
+Çər.;Ср;Wed
+C.a.;Чт;Thu
+Cümə;Пт;Fri
+Şənbə;Сб;Sat
+Bazar;Вс;Sun
+Bu məhdudiyyətlərlə uyğun yemək tapılmadı. Dietoloqla danış.;С такими ограничениями подходящих блюд нет. Поговори с диетологом.;No meals fit these restrictions. Talk to a dietitian.
+Dəyiş;Заменить;Swap
+Cəmi {n} kkal, {m} q zülal.;Всего {n} ккал, {m} г белка.;Total {n} kcal, {m} g protein.
+Gün ərzində susadıqca su iç.;Пей воду в течение дня по жажде.;Drink water through the day when thirsty.
+gündəlik hədəf;цель на день;daily target
+çəkini saxlamaq üçün;для сохранения веса;to keep your weight
+BKİ, {a};ИМТ, {a};BMI, {a}
+az çəki;недостаточный вес;underweight
+normal;норма;normal
+artıq çəki;избыточный вес;overweight
+piylənmə;ожирение;obesity
+Saxlamaq;Сохранить;Maintain
+planın məqsədi;цель плана;goal of the plan
+{a} Yaşı, boyu (sm) və çəkini (kq) düzgün yaz.;{a} Правильно укажи возраст, рост (см) и вес (кг).;{a} Enter a valid age, height (cm) and weight (kg).
+Yaşı, boyu (sm) və çəkini (kq) düzgün yaz.;Правильно укажи возраст, рост (см) и вес (кг).;Enter a valid age, height (cm) and weight (kg).
+18 yaşdan kiçiklər üçün kalori planı qurulmur, böyümə dövründə bunu pediatr müəyyən etməlidir. Yalnız ümumi hərəkətlər göstərilir.;Для детей и подростков до 18 лет план калорий не составляется: в период роста это решает педиатр. Показаны только общие упражнения.;No calorie plan is made for anyone under 18, because a paediatrician should decide that during growth. Only general exercises are shown.
+Çəkin boyuna görə azdır, arıqlama planı verilmir. Əvəzində sağlam çəki artımı göstərilir. Həkimlə danışmaq yaxşı olar.;Твой вес мал для твоего роста, план похудения не даётся. Вместо него показан здоровый набор веса. Лучше поговорить с врачом.;Your weight is low for your height, so no weight-loss plan is given. Healthy weight gain is shown instead. It would be good to talk to a doctor.
+Çəkin artıq normanın aşağı hissəsindədir. Çəkini saxlama planı göstərilir.;Твой вес уже у нижней границы нормы. Показан план сохранения веса.;Your weight is already at the lower end of normal. A maintenance plan is shown.
+Bədən kütləsi indeksin yüksəkdir. Kökəlmə məqsədini həkimlə müzakirə et.;У тебя высокий индекс массы тела. Обсуди набор веса с врачом.;Your body mass index is high. Discuss gaining weight with a doctor.
+Qeydində sağlamlıq vəziyyəti var. Kalori planı göstərilmir, həkimlə razılaşdır.;В заметке указано состояние здоровья. План калорий не показан, согласуй его с врачом.;Your notes mention a health condition. No calorie plan is shown, please agree one with your doctor.
+Tullanaraq əl-ayaq açma;Прыжки «звёздочка»;Jumping jacks
+Yumşaq düş, dizlər azca bükülü qalsın.;Приземляйся мягко, колени слегка согнуты.;Land softly and keep your knees slightly bent.
+Dizləri yuxarı çəkmə;Бег с высоким подниманием колен;High knees
+Kürək düz, addımlar tez və yüngül.;Спина прямая, шаги быстрые и лёгкие.;Back straight, steps quick and light.
+Dağa dırmanma;Скалолаз;Mountain climbers
+Çanağı qaldırma, qarın gərgin olsun.;Не поднимай таз, держи живот в напряжении.;Do not lift your hips and keep your core tight.
+Çömbəlmə;Приседания;Squats
+Topuqlar yerdə, dizlər ayaq ucunun istiqamətində.;Пятки на полу, колени в направлении носков.;Heels on the floor, knees in line with your toes.
+Yerdən qalxma;Отжимания;Push-ups
+Bədən bir xətt boyunca. Çətindirsə, dizdən və ya divardan et.;Тело в одну линию. Если тяжело, делай с колен или от стены.;Keep your body in one line. If it is hard, do it from the knees or against a wall.
+Addım çömbəlmə;Выпады;Lunges
+Arxa dizi yerə yaxınlaşdır, gövdə düz. Hər tərəfə növbə ilə.;Опускай заднее колено к полу, корпус прямо. Чередуй стороны.;Lower the back knee towards the floor, torso upright. Alternate sides.
+Plank;Планка;Plank
+Dirsəklər çiyinlərin altında, bərabər nəfəs al.;Локти под плечами, дыши ровно.;Elbows under your shoulders, breathe evenly.
+Çanaq qaldırma;Ягодичный мостик;Glute bridge
+Yuxarıda 1 saniyə dayan, ombanı sıx.;Задержись наверху на 1 секунду, сожми ягодицы.;Hold for 1 second at the top and squeeze your glutes.
+Qarın bükmə;Скручивания;Crunches
+Boyunu dartma, kürəyi yarıya qədər qaldır.;Не тяни шею, поднимай спину наполовину.;Do not pull your neck, lift your back halfway.
+Çiyin pressi;Жим над головой;Shoulder press
+Hantel və ya su butulkası ilə. Beli arxaya əymə.;С гантелями или бутылками воды. Не прогибай поясницу.;Use dumbbells or water bottles. Do not arch your back.
+Əyilərək çəkmə;Тяга в наклоне;Bent-over row
+Kürək düz, dirsəyi arxaya çək.;Спина прямая, тяни локоть назад.;Back straight, pull your elbow back.
+Biseps bükmə;Сгибания на бицепс;Biceps curls
+Dirsəklər bədənə yapışıq qalsın.;Локти прижаты к корпусу.;Keep your elbows close to your body.
+Bütün bədən, nəbz;Всё тело, пульс;Whole body, cardio
+Bud, qarın, nəbz;Бёдра, пресс, пульс;Thighs, abs, cardio
+Qarın, çiyin, nəbz;Пресс, плечи, пульс;Abs, shoulders, cardio
+Bud, omba;Бёдра, ягодицы;Thighs, glutes
+Sinə, triseps;Грудь, трицепс;Chest, triceps
+Qarın, bel;Пресс, поясница;Abs, lower back
+Omba, bud arxası;Ягодицы, задняя поверхность бедра;Glutes, hamstrings
+Qarın;Пресс;Abs
+Çiyin, triseps;Плечи, трицепс;Shoulders, triceps
+Kürək, biseps;Спина, бицепс;Back, biceps
+Biseps;Бицепс;Biceps
+{n} təkrar;Повторов: {n};Reps: {n}
+Dayandır;Пауза;Pause
+Davam et;Продолжить;Resume
+Başla;Начать;Start
+Dövrə {n}/{m};Круг {n}/{m};Round {n}/{m}
+Fasilə;Отдых;Rest
+Hazırlaş;Приготовься;Get ready
+{n} san iş, {m} san fasilə, {k} dövrə: təxminən {j} dəq;{n} с работа, {m} с отдых, круги: {k}, около {j} мин;{n} s work, {m} s rest, {k} rounds: about {j} min
+Əla! Məşq bitdi, 2–3 dəqiqə yavaş gəz və dartın.;Отлично! Тренировка окончена, походи 2–3 минуты и потянись.;Great! Workout done. Walk slowly for 2–3 minutes and stretch.
+Fasilə verilib;Пауза;Paused
+Hərəkət {n}/{m};Упражнение {n}/{m};Exercise {n}/{m}
+Növbəti hərəkətə bax və hazırlaş;Посмотри следующее упражнение и приготовься;Watch the next exercise and get ready
+{n} san;{n} с;{n} s
+Son 7 gündə {n} məşq tamamlamısan.;Тренировок за последние 7 дней: {n}.;Workouts completed in the last 7 days: {n}.
+Yağı təkrar-təkrar qızdırma, tüstülənən yağı işlətmə.;Не нагревай масло повторно, не используй дымящееся масло.;Do not reheat oil repeatedly or use oil that is smoking.
+Şəkər və doymuş yağ növ üzrə orta rəqəmdir, dəqiqini etiketdən yoxla.;Сахар и насыщенные жиры средние для этого типа, точные цифры смотри на этикетке.;Sugar and saturated fat are averages for this type, check the label for exact figures.
+"Kərə yağında bitki yağı olmamalıdır. ""Spred"" və ya ""marqarin"" yazısına bax.";В сливочном масле не должно быть растительных жиров. Ищи надпись «спред» или «маргарин».;"Butter should contain no vegetable fat. Look for the words ""spread"" or ""margarine""."
+Əlavə yağ və şəkər ola bilər, tərkibə bax.;Могут быть добавлены жир и сахар, смотри состав.;May contain added fat and sugar, check the ingredients.
+Yeməklə birgə içilən çay dəmirin mənimsənilməsini azaldır.;Чай во время еды ухудшает усвоение железа.;Tea with meals reduces iron absorption.
+Gözü və dərini qıcıqlandıra bilər.;Может раздражать глаза и кожу.;May irritate eyes and skin.
+Uşaq paltarını əlavə bir dəfə yaxala.;Детскую одежду полощи дополнительно.;Rinse children's clothes one extra time.
+Həssas dəridə ətirsiz növ seç.;При чувствительной коже выбирай без отдушек.;For sensitive skin choose a fragrance-free version.
+Bu, kərə yağı deyil: bitki yağı əsaslıdır.;Это не сливочное масло: основа из растительных жиров.;This is not butter: it is based on vegetable fat.
+Belə məhsullarda palma yağı tez-tez olur, etiketdən yoxla.;В таких продуктах часто есть пальмовое масло, проверь этикетку.;Products like this often contain palm oil, check the label.
+"Mağazada bəzən ""kərə yağı"" kimi adlandırılır.";В магазине его иногда называют «сливочным маслом».;"Shops sometimes call it ""butter""."
+Əlcək geyin, otağı havalandır.;Надень перчатки, проветри комнату.;Wear gloves and air the room.
+Gözə dəysə, bol su ilə yu.;При попадании в глаза промой большим количеством воды.;If it gets in the eyes, rinse with plenty of water.
+Gözə dəyməsin. Kiçik uşaq üçün göz yandırmayan uşaq şampunu seç.;Избегай попадания в глаза. Для малыша выбери детский шампунь без слёз.;Keep away from eyes. For small children choose a tear-free shampoo.
+Ətir və konservantlar həssas dəridə qıcıq yarada bilər.;Отдушки и консерванты могут раздражать чувствительную кожу.;Fragrance and preservatives may irritate sensitive skin.
+Kiçik uşağa tam bişmiş ver.;Маленькому ребёнку давай полностью приготовленным.;Give it to small children fully cooked.
+Tam bişir, çiy ətlə salatı eyni taxtada doğrama.;Готовь до полной готовности, не режь сырое мясо и салат на одной доске.;Cook thoroughly and do not cut raw meat and salad on the same board.
+Şəkərsiz qatığa təzə meyvə əlavə etmək daha yaxşıdır.;Лучше добавить свежие фрукты в несладкий йогурт.;Adding fresh fruit to unsweetened yoghurt is better.
+Flüorludursa: 3 yaşa qədər düyü dənəsi, 3–6 yaşda noxud boyda işlət.;Если с фтором: до 3 лет с рисовое зерно, в 3–6 лет с горошину.;If it contains fluoride: a rice-grain amount up to age 3, a pea-sized amount for ages 3–6.
+Flüorludur: 3 yaşa qədər düyü dənəsi, 3–6 yaşda noxud boyda işlət.;С фтором: до 3 лет с рисовое зерно, в 3–6 лет с горошину.;Contains fluoride: a rice-grain amount up to age 3, a pea-sized amount for ages 3–6.
+Uşaq udmasın.;Следи, чтобы ребёнок не проглотил.;Children must not swallow it.
+Boğulma riskinə görə körpəyə vermə.;Не давай младенцу: риск подавиться.;Do not give to babies: choking risk.
+"""Pendir məhsulu"" yazısı bitki yağı deməkdir, etiketə bax.";Надпись «сырный продукт» означает растительные жиры, смотри этикетку.;"""Cheese product"" means vegetable fat, check the label."
+"""Extra Virgin"" soyuq sıxımdır; ""Riviera"" və ""Pomace"" rafinə olunmuş yağ qarışığıdır.";"«Extra Virgin» холодного отжима; «Riviera» и «Pomace» это смеси с рафинированным маслом.";"""Extra Virgin"" is cold pressed; ""Riviera"" and ""Pomace"" are blends with refined oil."
+Uşaq qabını axar su altında yaxşı yaxala.;Детскую посуду хорошо ополосни под проточной водой.;Rinse children's dishes well under running water.
+Xlorlu və ya güclü ağardıcı ola bilər, dərini və gözü yandırır.;Может содержать хлор или сильный отбеливатель, обжигает кожу и глаза.;May contain chlorine or strong bleach, burns skin and eyes.
+Sirkə, turşu və ya ammonyaklı vasitə ilə heç vaxt qarışdırma: zəhərli qaz yaranır.;Никогда не смешивай с уксусом, кислотой или аммиаком: образуется ядовитый газ.;Never mix with vinegar, acid or ammonia: it creates toxic gas.
+Spreyi nəfəs alma, pəncərəni aç.;Не вдыхай спрей, открой окно.;Do not breathe in the spray, open a window.
+Əridici duzlar və yüksək duz var, uşağa hər gün vermə.;Есть соли-плавители и много соли, не давай ребёнку каждый день.;Contains emulsifying salts and a lot of salt, not for children every day.
+Kiçik uşağa qazsız su daha uyğundur.;Маленькому ребёнку лучше вода без газа.;Still water is better for small children.
+Şəkər yoxdur, amma süni şirinləşdirici və kofein var.;Сахара нет, но есть искусственные подсластители и кофеин.;No sugar, but contains artificial sweeteners and caffeine.
+Fenilketonuriyası olanlar etiketdə aspartama (E951) baxsın.;При фенилкетонурии проверь на этикетке аспартам (E951).;People with phenylketonuria should check the label for aspartame (E951).
+Adətən yarıdan çoxu şəkərdir.;Обычно больше половины это сахар.;Usually more than half of it is sugar.
+Qaymaq əvəzedicisində palma və ya kokos yağı ola bilər.;В заменителе сливок может быть пальмовое или кокосовое масло.;The creamer may contain palm or coconut oil.
+Güclü qələvi, turşu və ya xlor ola bilər, dərini və gözü yandırır.;Может содержать сильную щёлочь, кислоту или хлор, обжигает кожу и глаза.;May contain strong alkali, acid or chlorine, burns skin and eyes.
+Başqa təmizləyici ilə heç vaxt qarışdırma: zəhərli qaz yarana bilər.;Никогда не смешивай с другими средствами: может образоваться ядовитый газ.;Never mix with other cleaners: it can create toxic gas.
+Gözə dəyməsin.;Избегай попадания в глаза.;Keep away from eyes.
+Quru və həssas dəridə ətirsiz sabun daha uyğundur.;Для сухой и чувствительной кожи лучше мыло без отдушек.;Fragrance-free soap is better for dry, sensitive skin.
+Əlavə şəkər var, adi südün yerinə vermə.;Есть добавленный сахар, не заменяй этим обычное молоко.;Contains added sugar, do not use it instead of plain milk.
+Duz növ üzrə orta rəqəmdir, etiketdən yoxla.;Соль средняя для этого типа, проверь этикетку.;Salt is an average for this type, check the label.
+Unitazdan başqa yerə atma.;Используй только для унитаза.;Use only in the toilet bowl.
+Həssas dəridə ətirsiz və rəngsiz növ seç.;При чувствительной коже выбирай без отдушек и красителей.;For sensitive skin choose one without fragrance or dye.
+Müalicəvi süfrə suyudur, gündəlik su yerinə içilmir. Uşağa həkimlə məsləhətləş.;Это лечебно-столовая вода, не замена обычной. Для ребёнка посоветуйся с врачом.;This is medicinal table water, not for everyday drinking. Ask a doctor before giving it to a child.
+Gözü və dərini qıcıqlandırır, əlcək geyin.;Раздражает глаза и кожу, надень перчатки.;Irritates eyes and skin, wear gloves.
+Tozunu nəfəs alma.;Не вдыхай порошок.;Do not breathe in the powder.
+MCI/MI konservantları həssas adamda allergiya yarada bilər.;Консерванты MCI/MI могут вызвать аллергию у чувствительных людей.;MCI/MI preservatives can cause allergy in sensitive people.
+Kiçik uşaq üçün deyil, göz yandırmayan uşaq şampunu seç.;Не для маленьких детей, выбери детский шампунь без слёз.;Not for small children, choose a tear-free children's shampoo.
+Qızartı yaranarsa, dayandır və su ilə təmizlə.;При покраснении прекрати использование и промой водой.;If redness appears, stop using it and rinse with water.
+Tualetə atma.;Не бросай в унитаз.;Do not flush.
+Duz çox yüksəkdir. Ədviyyat paketini tam əlavə etmə.;Очень много соли. Не добавляй весь пакетик приправы.;Very high in salt. Do not use the whole seasoning sachet.
+Bitki yağı əlavə olunmamalıdır, tərkibdə yalnız süd və şəkər axtar.;Растительных жиров быть не должно, в составе ищи только молоко и сахар.;No vegetable fat should be added: look for just milk and sugar in the ingredients.
+Öz şəkəri çoxdur, 1–3 ədəd kifayətdir. Kiçik uşağa çəyirdəksiz və doğranmış ver.;Много собственного сахара, достаточно 1–3 штук. Малышу давай без косточки и нарезанными.;High in natural sugar, 1–3 pieces are enough. For small children remove the stone and chop.
+Uşaq konfet və ya oyuncaq sana bilər.;Ребёнок может принять за конфету или игрушку.;Children may mistake it for a sweet or toy.
+Əl ilə tutandan sonra yu.;После контакта вымой руки.;Wash your hands after touching it.
+2 yaşa qədər uşağa adətən tam yağlı süd daha uyğundur.;Детям до 2 лет обычно больше подходит цельное молоко.;Whole milk usually suits children under 2 better.
+"Adında ""xama"" yox, ""xama məhsulu"" yazılıb. Belə məhsullarda süd yağının bir hissəsi adətən bitki yağı ilə əvəz olunur. Etiketdə ""palma"" və ya ""bitki yağı"" axtar.";Написано не «сметана», а «сметанный продукт». В таких продуктах часть молочного жира обычно заменена растительным. Ищи на этикетке «пальмовое» или «растительный жир».;"It says ""sour cream product"", not ""sour cream"". In such products part of the milk fat is usually replaced with vegetable fat. Look for ""palm"" or ""vegetable oil"" on the label."
+Əlavə şəkər 2 yaşa qədər uşağa verilmir. Böyük uşaqda və böyükdə gündə 25 qramdan az olması tövsiyə olunur.;Добавленный сахар детям до 2 лет не дают. Старшим детям и взрослым рекомендуется меньше 25 г в день.;Added sugar is not given to children under 2. For older children and adults, less than 25 g a day is recommended.
+"1 yaşa qədər uşağın yeməyinə duz əlavə etmə. Etiketdə ""yodlaşdırılmış"" yazısına bax.";Не соли еду ребёнка до 1 года. Ищи на этикетке слово «йодированная».;"Do not add salt to food for babies under 1. Look for ""iodised"" on the label."
+Kofeinli qazlı içkidir. Şəkər miqdarını etiketdən yaz.;Газированный напиток с кофеином. Впиши количество сахара с этикетки.;A fizzy drink with caffeine. Enter the sugar amount from the label.
+Yeməklə təmas edən səthi sonra su ilə sil.;Поверхности, контактирующие с едой, потом протри водой.;Wipe food surfaces with water afterwards.
+Uşaq udmasın, fırçalamaya böyük nəzarət etsin.;Ребёнок не должен глотать, чистка под присмотром взрослого.;Children must not swallow it, an adult should supervise brushing.
+Yaş həddi 6+ göstərilib.;Указано возрастное ограничение 6+.;Age limit 6+ is stated.
+Uşaq udmasın, noxud boyda işlət.;Ребёнок не должен глотать, используй с горошину.;Children must not swallow it, use a pea-sized amount.
+Ətirə həssaslıq varsa, etiketi yoxla.;При чувствительности к отдушкам проверь этикетку.;If you are sensitive to fragrance, check the label.
+Tualetə atma, borunu tutur.;Не бросай в унитаз: засоряет трубы.;Do not flush: it blocks pipes.
+Körpə üçün ətirsiz və spirtsiz növ seç.;Для младенца выбирай без отдушек и спирта.;For babies choose one without fragrance or alcohol.
+Qiyməni tam bişir, içi çəhrayı qalmasın.;Полностью прожаривай фарш, внутри не должно быть розового.;Cook mince thoroughly, with no pink inside.
+3 aydan bir dəyiş.;Меняй раз в 3 месяца.;Replace every 3 months.
+Kiçik uşaq ağzında fırça ilə qaçmasın.;Малыш не должен бегать со щёткой во рту.;Small children must not run with a brush in their mouth.
+{n} q;{n} г;{n} g
+Enerji {n} kkal, zülal {m} q;Энергия {n} ккал, белки {m} г;Energy {n} kcal, protein {m} g
+Fındıq;Фундук;Hazelnut
+badam;миндаль;almond
+Dil;Язык;Language
