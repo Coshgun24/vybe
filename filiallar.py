@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""VYBE: Araz, Bravo və Bazarstore filiallarının dəqiq yerini rəsmi saytlardan yeniləyir.
+"""VYBE: Araz və Bravo filiallarının dəqiq yerini rəsmi saytlardan yeniləyir.
 
-    python filiallar.py                 üç mağaza
+    python filiallar.py                 iki mağaza
     python filiallar.py Araz --goster   bir mağaza, brauzer pəncərəsi ilə
 
 Nəticə data/magazalar.csv-yə yazılır. Mağazanın saytından ən azı 20 filial koordinatı alınmasa,
 həmin mağazanın köhnə siyahısı olduğu kimi qalır.
 """
-import argparse, csv, re, sys
+import argparse, csv, json, re, sys
 from pathlib import Path
 from urllib.robotparser import RobotFileParser
 from urllib.parse import urlsplit
@@ -15,9 +15,9 @@ from urllib.parse import urlsplit
 F = Path(__file__).resolve().parent / "data" / "magazalar.csv"
 COLS = ["sebeke", "filial", "unvan", "lat", "lon", "saat", "deqiqlik"]
 URL = {"Bravo": "https://bravosupermarket.az/en/branches/",
-       "Bazarstore": "https://bazarstore.az/stores",
        "Araz": "https://www.arazmarket.az/az/stores"}
 MIN = 20
+ARAZ_KINDS = {"Superstore", "Supermarket"}          # Minimarket və Express siyahıya salınmır
 
 BRAVO = r"""() => [...document.querySelectorAll('article')].map(a => {
   const g = [...a.querySelectorAll('a')].map(x => x.href).find(h => /destination=/.test(h));
@@ -63,52 +63,24 @@ def bravo(page):
     return out
 
 
-def bazarstore(page):
-    out, items = [], page.locator("li:has(button):has-text('(012)')")
-    page.wait_for_selector("text=/mağaza göstərilir/")
-    for i in range(items.count()):
-        li = items.nth(i)
-        li.locator("button").first.click()
-        try:
-            href = li.locator("a[href*='destination=']").first.get_attribute("href", timeout=4000)
-        except Exception:
-            continue
-        lines = [t.strip() for t in li.inner_text().split("\n") if t.strip()]
-        m = re.search(r"destination=(-?[\d.]+)(?:,|%2C)(-?[\d.]+)", href or "")
-        if m and len(lines) > 1:
-            out.append(row("Bazarstore", lines[0], lines[1], m[1], m[2], " ".join(lines[2:])))
-        page.wait_for_timeout(400)
-    return out
-
-
-def walk(o):
-    """Saytın öz JSON cavabında koordinatı olan obyektləri tap"""
-    if isinstance(o, dict):
-        low = {str(k).lower(): v for k, v in o.items()}
-        get = lambda *ks: next((low[k] for k in ks if low.get(k) not in (None, "") and not isinstance(low[k], (list, dict))), None)
-        la, lo = get("lat", "latitude", "map_lat", "maplat"), get("lng", "lon", "long", "longitude", "map_lng", "maplng")
-        name = get("name", "title", "store_name", "storename", "name_az", "title_az")
-        if la and lo and name:
-            yield name, get("address", "adress", "location", "address_az") or "", la, lo, " ".join(str(v) for k, v in low.items() if re.search(r"hour|time|saat|open|close", k) and isinstance(v, str))
-        for v in o.values():
-            yield from walk(v)
-    elif isinstance(o, list):
-        for v in o:
-            yield from walk(v)
-
-
-def araz(page, bag):
-    page.wait_for_timeout(6000)
-    out = {}
-    for data in bag:
-        for n, a, la, lo, h in walk(data):
-            if r := row("Araz", n, a, la, lo, h):
-                out[r["filial"], r["lat"], r["lon"]] = r
+def araz(html):
+    """Filiallar səhifənin öz içindədir: {"title","address","work_time","lat","lon","category_title"}. Yalnız böyük mağazalar götürülür."""
+    text, out, kinds = html.replace('\\"', '"'), {}, {}
+    i = text.find('"stores":[')
+    if i < 0:
+        return []
+    items, _ = json.JSONDecoder(strict=False).raw_decode(text[i + 9:].replace("\\\\", "\\"))
+    for x in items:
+        kind = x.get("category_title") or "?"
+        kinds[kind] = kinds.get(kind, 0) + 1
+        if kind in ARAZ_KINDS and (r := row("Araz", x.get("title"), x.get("address"), x.get("lat"), x.get("lon"), x.get("work_time"))):
+            out[r["filial"], r["lat"], r["lon"]] = r
+    print("  Araz saytında:", ", ".join(f"{k} {n}" for k, n in sorted(kinds.items())))
     return list(out.values())
 
 
 def collect(shop, ctx):
-    url, bag = URL[shop], []
+    url = URL[shop]
     s = urlsplit(url)
     r = ctx.request.get(f"{s.scheme}://{s.netloc}/robots.txt")
     rp = RobotFileParser()
@@ -122,19 +94,12 @@ def collect(shop, ctx):
         return []
     page = ctx.new_page()
 
-    def keep(r):
-        try:
-            if "json" in r.headers.get("content-type", ""):
-                bag.append(r.json())
-        except Exception:
-            pass
-    page.on("response", keep)
     r = page.goto(url, wait_until="domcontentloaded", timeout=60000)
     if r and r.status in (401, 403, 429):
         print(f"{shop}: sayt {r.status} qaytardı, dayandı")
         return []
     page.wait_for_timeout(2500)
-    got = araz(page, bag) if shop == "Araz" else {"Bravo": bravo, "Bazarstore": bazarstore}[shop](page)
+    got = araz(r.text()) if shop == "Araz" else bravo(page)
     page.close()
     return [x for x in got if x]
 
@@ -145,7 +110,7 @@ def merge(old, shop, new):
 
 def main():
     a = argparse.ArgumentParser()
-    a.add_argument("magaza", nargs="*", metavar="Araz|Bravo|Bazarstore")
+    a.add_argument("magaza", nargs="*", metavar="Araz|Bravo")
     a.add_argument("--goster", action="store_true")
     a = a.parse_args()
     from playwright.sync_api import sync_playwright

@@ -9,7 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 RAW, OUT = ROOT / "data" / "xam", ROOT / "data" / "qiymetler.json"
-SHOPS = ("Araz", "Bravo", "Bazarstore")
+SHOPS = ("Araz", "Bravo")
+VERSION = 2             # qiymət oxuma qaydası dəyişəndə artır: köhnə qayda ilə oxunan Bravo qiymətləri atılır
 KEEP_DAYS = 10          # bu qədər gün görünməyən qiymət silinir
 JUMP = 4                # qiymət birdən 4 dəfə dəyişərsə, bir dəfəyə inanmır
 
@@ -103,10 +104,17 @@ CATS = [  # (açar sözlər, kateqoriya, növ) – ilk uyğun gələn. Mağazan�
     (r"meyve|terevez|goyerti|\bet\b|\beti\b|toyuq|hinduska|baliq|qizilbaliq|kolbasa|sosis|servelat|vetcina|deniz|ag et|qirmizi et|alma\b|banan|portagal|pomidor|xiyar|kartof|sogan", "Meyvə, tərəvəz, ət", "qida"),
 ]
 SLUG = [  # Bravo-nun bölmə ünvanları (orada ə, ı kimi hərflər düşüb)
-    (r"heyvan|itlr|pisik|qulluq-mhsullar", "Heyvan üçün", "meiset"),
+    (r"^agz-", "Şirniyyat", "qida"),
+    (r"^krem-pasta|^rulet", "Şirniyyat", "qida"),
+    (r"^zeytun-mhs", "Konserv, sous", "qida"),
+    (r"^usaq-qidalar", "Uşaq qidası", "qida"),
+    (r"^usaqlar-ucun-baxm|^dri|^dus-gel|^dezod|-tras-|kosmetik|kalon|^guns|manikur|qoruyucular|^saca?-", "Gigiyena", "meiset"),
+    (r"batareya|lampalar|oyuncaq|ofis|samlar|kampinq|tekstil|avtomobil", "Ev əşyaları", "meiset"),
+    (r"^syqlar|^qlutensiz", "Taxıl, makaron, çörək", "qida"),
+    (r"heyvan|^itlr|pisik|^qulluq-mhsullar", "Heyvan üçün", "meiset"),
     (r"salfet|kagz|uskaq-bez", "Kağız, salfet", "meiset"),
     (r"^sac|sampun|uz-v-bdn|duslar|dezodor|dis-|agiz|sabun|gigiyen", "Gigiyena", "meiset"),
-    (r"temizl|tmizl|yuyucu|qabyuyan|agardici|travtlndiricilri|hsrat|sus-v|mebel", "Ev təmizliyi", "meiset"),
+    (r"temizl|tmizl|yuyucu|qabyuyan|agardici|agardc|yumsaldc|travtlndiricilri|hsrat|sus-v|mebel", "Ev təmizliyi", "meiset"),
     (r"qablar|cngl|folqa|strec|torba|xrdavat|syalar|aksesuar|bisirm-(kagz|mhsullar)|birdf", "Ev əşyaları", "meiset"),
     (r"^dondur|donmus", "Dondurulmuş", "qida"),
     (r"makaron|duyul|bakliyyat|un-mhsullar|corkl|corklr|lavas|taxl|shr-yemk", "Taxıl, makaron, çörək", "qida"),
@@ -119,6 +127,22 @@ SLUG = [  # Bravo-nun bölmə ünvanları (orada ə, ı kimi hərflər düşüb)
     (r"sud|pendir|qatq|qaymaq|xama|yoqurt|yumurta|ayran|ksmik|srok", "Süd məhsulları", "qida"),
     (r"meyv|trvz|^t-|^tz-t|toyuq|balq|dniz|kolbasa|sosis|his-ver|delikates", "Meyvə, tərəvəz, ət", "qida"),
 ]
+EXTRA = [  # yuxarıdakılar tapmayanda: daha geniş sözlər və tanınmış markalar
+    (r"usaq (qida|puresi|siyig)|korpe|nestogen|nutrilak|humana|kabrita|\bbebi\b|agusha|\bpure(si)? .*\d\+", "Uşaq qidası", "qida"),
+    (r"\bsam(i|lar|lari)?\b|xmas|\bled\b|headband|\bmug\b|\bplate\b|placemat|ornam|silverw|silver wire|tealight|snowflake|plush|nutcar|\bball \d|toybox|bambuk|hang(ing)?[ _]?deco|yeni il|stic?ker|sticer|santa (?!singles)|\bbow\b|\bbowl|branch|brench|ornament|ribbon|cristmas|christmas|decor|wreath|garland|yolka|oyuncaq|supertoys|kukla|defter|copy book|qelem\b.*(1-li|ofis)|matara|batar|duracell|energizer|lampa|qab(i|da)?\b.*plast|dunya pl|organizer|storage|tablet?h? cl|dif+uz|bispol|aroma ?cub|stekan|fincan|bosqab|tava\b|cengel|qasiq|bicaq|taxta cubuq|mirror", "Ev əşyaları", "meiset"),
+    (r"napkin|huggies|predo|sleepy", "Kağız, salfet", "meiset"),
+    (r"\bbref\b|persol|bleach|softener|softenner|lenor|yumusald|yumsald|agartici|xlor\b|perwol|berpa ediciler|\bvernel|\bariel|\bpersil|\bfairy|freshbar", "Ev təmizliyi", "meiset"),
+    (r"johnson|bubchen|aquafresh|splat|talcum|soap\b|sampu|balzam|\bbalm\b|balsam|kondis|condition|\bhair|\bsac(i|lar|lari)?\b|boyasi|krem boya|color nat|excel+[ae]?n|\bexcell\b|palet+e|oksidant|developer|elseve|fructis|elidor|gliss|syoss|pantene|morfose|prelest|\bogx\b|\btaft\b|h&s|head.?should|loreal|l'oreal|lakme|alix|life color|farmavita|\bmiss magic|studio|serum|tonik|losyon|lotion|losy\b|\bmaska|ulguc|gillette|venus|\bmach3|teras|blue ?3|extra2|parfum|kolonya|deo\b|sprey|roll-on|antipers|\baxe\b|\bnivea|\barko\b|garnier|shower|\bgel\b|\bqel\b|pambiq|qulaq cop|cotton bud|maqqas|make up|kosmetik|dirnaq|aseton|prezervativ|durex|contex|\bspf|gunesden|floss|dis ip|\bveet|vitek?s|belita|biolita|eveline|babydove|babycoccole|\bkrem(i|ler)?\b.*(uz\b|el\b|beden|deri|massaj|ucun|\d ?ml)|(uz|el|beden|usaq|goz|gece) krem|krem detsk", "Gigiyena", "meiset"),
+    (r"\btea\b|ice ?tea|fuse ?tea|buz+ tea|berg ?tea|lipton .*(330|500|1 ?l)|limonad|lemonade|feyxoa|gulustan|kazbe|natakhtari|zedazeni|uludag|kizilay|frutti\b|frutiva|nekta|dobry|multivit|drink\b|dring|energy|gorilla|laimon|marmell|moonberry|\bmia\b|bizon|borjomi|evian|volvic|ulusu|yessentuki|salgam|napitok|sandora|dr pepper|privet|sochnaya|mango .*l\b|moxito|full (nitro|orange)|usaq sampani|kokos drink", "Su, içki", "icki"),
+    (r"berqamot|cay(i)?\b|cof+e|caf+it|cikor|latte|isti sokalad", "Çay, qəhvə", "icki"),
+    (r"spag|penne|fusil|farfal|fet+uc|tagliat|lasan|rigat|barilla|garofalo|cecco|reggia|pasteroni|\bmutlu\b|tanelli|linguin|vermi[cs]|sehriye|mant[iy]\b|manna|manni\b|lapsa|rollton|dosirak|anakom|unu\b|pseni|pshen|kuskus|kinoa|dari\b|perlova|popkorn|popcorn|otrubi|kepe[ky]|gerkules|xleb[ct]?s?[ic]|funchose|funcoza|makarna|bulqur|vermesil|vermesel|fiyonk|kepenek|kelebek|la molisana|sandwich|hot doq|saurma|fokacca|lopa|dietik|\bmaya(si)?\b|qutabliq|kete|qogal|qlutensiz|glutensiz|gluten free|cereal|plov|qidam|bugda|qarisim|etimek", "Taxıl, makaron, çörək", "qida"),
+    (r"xengel|krevet|krab|osminoq|burgeri", "Dondurulmuş", "qida"),
+    (r"kurabi|kek\b|choco|cokop|pie\b|bar\b|baton|protein|pudin[gq]|jele|donut|muffin|brawnie|brownie|lokum|pismaniy|pryan[iy]|sus[hk]k|su[xh]ari|krendel|xrusteam|xrus team|kozinak|zolotoy|haribo|marshm|chama|masmello|maltes|kinder|snickers|twix|bounty|milka|milkway|mars\b|nutella|kit ?kat|nuts\b|tof+if|lindt|ferrero|chupa|chikalab|kikiriki|puste\b|fistig?i|findig?i|badam\b|qoz\b|qurusu\b|qurudul|kismis|kokos|nogul|iris\b|vanelli|albeni|cheetos|bismak|konfella|\bkoke|kulce|sendvic|kruasan|cruas|lolli?pop|melody|sekerleme|biscuit|biskiv|biskrem|petit|pasti(l|la)|tadim|ciko|haqris|lebuleb|sirinles|alpen|babayev|monamo|posipka|reng(lendirici)?\b|jelatin|santi|krem santi|bakus|mr\. snack|fitness|dilimleri|kidsbox|ledi|lady fing|n1 extra|patron|gunebaxan tumu|suski|crispy|fruktoza|siropu", "Şirniyyat", "qida"),
+    (r"sarikok|darcin|\bhil\b|zencefil|mixek|kisnis|sumax|xmeli|defne|kekliko|kabartma|qabartma|vanil (?!400|450)|vanilin|nisas|nisant|\bnid\b|ilgim|soyigit|steviya|sirinlesdirici|tatland|qamis|seker sarma|tekli sarma|dadlandirici|rozmarin|serek|kunc|kunjut|toxum|baharat|\bsol\b|reyhan|agar|aqar|yag(i|lar)\b", "Yağ, şəkər, duz", "ingredient"),
+    (r"provansal|xozayki|dolmasi|soy sauce|salat|\bmay (doypak|banka)|narser|narsher|narsab|pesto|teriyaki|vasabi|ajvar|acika|leco|kurus|marinad|konservi|\bcem|cemli|behmez|\bbali\b|sorba|pastasi|kimci|salati|koreya|jerky", "Konserv, sous", "qida"),
+    (r"qatig|suzme|curd|cheese|savushkin|icim fit|\bpend|peynir|mozar|rikot|scamorz|padano|danablu|hochland|\bmilk\b|almond|alpro|tvorok|srok|cream|krem uht|kokteyl|fruttis|epica|kasa ris|icim|qaymag|svalya|savus|komo\b|spartak|sudu\b", "Süd məhsulları", "qida"),
+    (r"armud|avokado|badimcan|biber|heyva|kinkan|laym|limon|manda?rin|man[qg]o|\bnar\b|pomel|qrey[pf]+r?[uf]+r?t|qreyp|qreyf|\bgrape|xurma|yemis|uzum|tamarind|gobelek|kelem|balqabaq|kabak|\bkok\b|cugundur|brokol|sarimsaq|zogal|alca|erik|saftali|gilas|ciyelek|terxun|\bbud\b|qanad|petenek|hicaz|\bseba\b|mercan|merc?an|sardel|iveriya|iferiya|iftar|haci turqay|selman|\bfile\b|kofte|pastirm|jambon|mortadel|salam\b|delikat|danet|\bpinar\b|\bpiliç|losos|\bdana\b|\bmal et|qara baliq|kuru", "Meyvə, tərəvəz, ət", "qida"),
+]
 
 
 def classify(name, cat):
@@ -127,10 +151,11 @@ def classify(name, cat):
             if re.search(rx, cat):
                 return c, t
         cat = ""
-    for text in (fold(cat), fold(name)):
-        for rx, c, t in CATS:
-            if text and re.search(rx, text):
-                return c, t
+    for table in (CATS, EXTRA):
+        for text in (fold(cat), fold(name)):
+            for rx, c, t in table:
+                if text and re.search(rx, text):
+                    return c, t
     return "Digər", "qida"
 
 
@@ -157,7 +182,9 @@ def merge(today=None):
     for v in prev["qiymet"].values():
         for sh in [sh for sh, x in v.items() if re.search(r"/(blog|news|campaigns)/", x.get("u") or "")]:
             del v[sh]
-    prices, fresh = {k: dict(v) for k, v in prev["qiymet"].items()}, dict(prev["yeni"])
+    stale = prev.get("v", 1) < VERSION
+    prices = {k: {s: x for s, x in v.items() if s in SHOPS and not (stale and s == "Bravo")} for k, v in prev["qiymet"].items()}
+    fresh = dict(prev["yeni"])
     stats = {}
     for shop in SHOPS:
         f = RAW / f"{shop}.json"
@@ -171,7 +198,7 @@ def merge(today=None):
         for key, it in sorted(json.loads(f.read_text(encoding="utf-8")).items()):
             if now - datetime.fromisoformat(it["t"]) > timedelta(days=KEEP_DAYS):
                 continue
-            if re.search(r"/(blog|news|campaigns)/", it["u"] or ""):
+            if re.search(r"/(blog|news|campaigns)/", it["u"] or "") or (shop == "Bravo" and it.get("v", 1) < VERSION):
                 continue
             k = parse(it["n"])
             pid = links.get(it["u"]) if it["u"] else None
@@ -221,7 +248,7 @@ def merge(today=None):
     limit = (now - timedelta(days=KEEP_DAYS)).date().isoformat()
     prices = {i: w for i, v in prices.items() if (w := {s: x for s, x in v.items() if x["t"] >= limit})}
     fresh = {i: v for i, v in fresh.items() if i in prices}
-    OUT.write_text(json.dumps({"vaxt": now.isoformat(timespec="minutes"), "qiymet": prices, "yeni": fresh}, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    OUT.write_text(json.dumps({"v": VERSION, "vaxt": now.isoformat(timespec="minutes"), "qiymet": prices, "yeni": fresh}, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
     for s, t in stats.items():
         print(f"{s}: {t}")
     print("2+ mağazada:", sum(len(v) > 1 for v in prices.values()), "| skanla tapılan yeni məhsul:", len(fresh))

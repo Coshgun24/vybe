@@ -1,6 +1,6 @@
 # VYBE
 
-Python cədvəllərdən hazır sayt qurur, skaner isə hər 12 saatdan bir Araz, Bravo və Bazarstore saytlarından qiymətləri yeniləyir.
+Python cədvəllərdən hazır sayt qurur, skaner isə hər 12 saatdan bir Araz və Bravo saytlarından qiymətləri yeniləyir.
 
 ## Bir dəfəlik quraşdırma
 1. github.com-da **Public** repo yarat (məsələn, `vybe`) və bu qovluğun **içindəkiləri** ora yüklə. `.github` qovluğunun da yükləndiyini yoxla.
@@ -14,7 +14,7 @@ Repo Public olmalıdır: sayt təzə qiymətləri `data/data.json` faylından bi
 - `skaner.py`: bir mağazanı gəzir. Sınaq: `python skaner.py Araz --deqiqe 2 --goster`
 - `birlesdir.py`: eyni məhsulu mağazalar arasında tapır
 - `build.py`: saytı `dist/` qovluğuna qurur. `python build.py --serve` → http://localhost:8000
-- `filiallar.py`: üç şəbəkənin filiallarının yerini rəsmi saytlardan yeniləyir (GitHub-da həftədə bir özü işləyir). İlk dəfə öz kompüterində `python filiallar.py` işlət: "təxmini" yerlər dəqiqləşir
+- `filiallar.py`: Bravo-nun bütün, Araz-ın Superstore və Supermarket filiallarını rəsmi saytlardan yeniləyir (GitHub-da həftədə bir özü işləyir)
 - `sinaq.py`: sınaqlar
 - `src/mesq.js`: məşq pleyeri və hərəkətlər, `src/dil.js`: dil mexanizmi
 - `data/mehsullar.csv`: əl ilə yoxlanan məhsullar, tərkib, barkod (Excel, ayırıcı `;`)

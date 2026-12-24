@@ -132,7 +132,7 @@ nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stro
 <div class="w two" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))">
 <div class="stackv"><h2 id="pTitle"></h2><div class="pr" id="prices"></div><p id="pMiss" class="sm mut"></p>
 <details class="note"><summary><b>Mağazada gördüyün qiyməti əlavə et</b></summary><div class="row" style="margin-top:12px;align-items:end"><label style="flex:1 1 140px">Mağaza<select id="uShop"></select></label><label style="flex:1 1 100px">Qiymət, ₼<input id="uPrice" inputmode="decimal"></label><button class="pri" id="uGo">Əlavə et</button></div><p id="uMsg" class="sm" role="status"></p></details><div class="note sendBox stackv" hidden></div>
-<p class="sm mut"><span id="stamp"></span> <span>Araz, Bravo və Bazarstore-un onlayn siyahılarından götürülüb. Filiala və endirimə görə dəyişir, almazdan əvvəl rəfdəki qiymətə bax.</span></p></div>
+<p class="sm mut"><span id="stamp"></span> <span>Araz və Bravo-nun onlayn siyahılarından götürülüb. Filiala və endirimə görə dəyişir, almazdan əvvəl rəfdəki qiymətə bax.</span></p></div>
 <div class="stackv"><h2>Səbət hansı mağazada ucuzdur?</h2><input id="bq" type="search" placeholder="Səbət üçün məhsul axtar" aria-label="Səbət üçün məhsul axtar" autocomplete="off"><div class="row" style="flex-wrap:nowrap"><select id="bSel" aria-label="Səbətə məhsul seç"></select><button class="pri" id="bAdd" style="flex:none">Əlavə et</button></div><div class="basket" id="basket"></div><div class="stackv" id="bTotals"></div></div>
 </div></section>
 
@@ -382,7 +382,7 @@ $('uShop').innerHTML=SHOPS.map(s=>`<option>${s}</option>`).join('');
 $('uGo').onclick=()=>{const v=num($('uPrice').value);if(!v){$('uMsg').textContent='Qiyməti rəqəmlə yaz, məs. 1,20';return}(UP[pcur]??={})[$('uShop').value]=v;save('prices',UP);$('uPrice').value='';$('uMsg').textContent='Əlavə olundu.';sendM='';drawSend();const b=$('bSel').value;fillSel();if(b)$('bSel').value=b;drawPr()};
 
 /* ---------- Mağazalar ---------- */
-const COL={Araz:'#2f8f1d',Bravo:'#1467b3',Bazarstore:'#a34e00'};
+const COL={Araz:'#2f8f1d',Bravo:'#1467b3'};
 let ST=DB.stores;
 const AR={'28 May':[40.3798,49.8486],'20 Yanvar':[40.4043,49.808],'Azadlıq prospekti':[40.4258,49.843],'Badamdar':[40.348,49.812],'Bakıxanov':[40.418,49.957],'Dərnəgül':[40.4253,49.8617],'Elmlər Akademiyası':[40.3753,49.8152],'Əhmədli':[40.3853,49.954],'Gənclik':[40.4005,49.8515],'Həzi Aslanov':[40.3735,49.9535],'Hövsan':[40.372,50.078],'İçərişəhər':[40.366,49.8317],'İnşaatçılar':[40.3911,49.8023],'Koroğlu':[40.4209,49.9178],'Memar Əcəmi':[40.4118,49.8139],'Neftçilər':[40.4107,49.9429],'Nərimanov':[40.4029,49.8706],'Qara Qarayev':[40.4175,49.934],'Sahil':[40.3717,49.8443],'Xalqlar Dostluğu':[40.3975,49.953],'Xətai':[40.3828,49.8722],'Yasamal':[40.383,49.81],'Yeni Günəşli':[40.3866,49.975],'Buzovna, Mərdəkan':[40.505,50.13],'Lökbatan':[40.3225,49.7328],'Masazır':[40.4875,49.756],'Maştağa':[40.5317,49.9912],'Sabunçu':[40.4431,49.9427],'Şüvəlan':[40.4863,50.1667],'Xırdalan':[40.4486,49.7554],'Sumqayıt':[40.5734,49.6912],'Gəncə':[40.682,46.36]};
 let me=AR[load('area','28 May')]||AR['28 May'],sf='Hamısı',sLim=8;$('area').innerHTML='<option value="" disabled hidden>Mənim yerim</option>'+Object.keys(AR).map(k=>`<option value="${k}">${k}</option>`).join('');$('area').value=load('area','28 May');if(!$('area').value)$('area').value='28 May';
@@ -402,9 +402,9 @@ $('area').onchange=e=>{me=AR[e.target.value];save('area',e.target.value);sLim=8;
 $('sOpen').onchange=()=>{sLim=8;drawS()};$('sMore').onclick=()=>{sLim+=12;drawS()};
 $('geo').onclick=()=>{const no=()=>$('geoMsg').textContent='Yer məlumatı burada açıq deyil. Siyahıdan ən yaxın rayonu seç.';if(!navigator.geolocation)return no();$('geoMsg').textContent='Yerin axtarılır…';
  try{navigator.geolocation.getCurrentPosition(p=>{me=[p.coords.latitude,p.coords.longitude];$('area').value='';sLim=8;$('geoMsg').textContent='Yerin tapıldı (dəqiqlik təxminən '+Math.round(p.coords.accuracy)+' m).';drawS()},no,{enableHighAccuracy:true,timeout:12000})}catch{no()}};
-$('osm').onclick=async()=>{$('osmMsg').textContent='Yüklənir…';try{const q=`[out:json][timeout:20];nwr[shop][name~"^(araz|bravo|bazar ?store)",i](around:6000,${me[0]},${me[1]});out center 200;`;
+$('osm').onclick=async()=>{$('osmMsg').textContent='Yüklənir…';try{const q=`[out:json][timeout:20];nwr[shop][name~"^(araz|bravo)",i](around:6000,${me[0]},${me[1]});out center 200;`;
  const r=await fetch('https://overpass-api.de/api/interpreter',{method:'POST',body:new URLSearchParams({data:q})});if(!r.ok)throw 0;const j=await r.json();
- const l=j.elements.map(e=>{const n=e.tags.name,c=[['Araz',/^araz/i],['Bravo',/^bravo/i],['Bazarstore',/^bazar ?store/i]].find(x=>x[1].test(n));return c&&{c:c[0],n:n.replace(c[1],'').trim(),a:[e.tags['addr:street'],e.tags['addr:housenumber']].filter(Boolean).join(' ')||'OpenStreetMap',la:e.lat??e.center?.lat,lo:e.lon??e.center?.lon,h:e.tags.opening_hours==='24/7'?'24/7':''}}).filter(x=>x&&x.la);
+ const l=j.elements.map(e=>{const n=e.tags.name,c=[['Araz',/^araz/i],['Bravo',/^bravo/i]].find(x=>x[1].test(n));return c&&{c:c[0],n:n.replace(c[1],'').trim(),a:[e.tags['addr:street'],e.tags['addr:housenumber']].filter(Boolean).join(' ')||'OpenStreetMap',la:e.lat??e.center?.lat,lo:e.lon??e.center?.lon,h:e.tags.opening_hours==='24/7'?'24/7':''}}).filter(x=>x&&x.la);
  const nw=l.filter(a=>!ST.some(b=>b.c===a.c&&Math.hypot((a.la-b.la)*111,(a.lo-b.lo)*85)<(b.x?.35:.12)));ST=[...ST,...nw];sf='Hamısı';$('osmMsg').textContent=nw.length?nw.length+' yeni filial əlavə olundu. © OpenStreetMap iştirakçıları':'6 km ətrafda siyahıda olmayan filial tapılmadı.';drawS()}catch{$('osmMsg').textContent='OpenStreetMap-a çıxış alınmadı. Sonra yenidən yoxla.'}};
 
 /* ---------- Dieta ---------- */
