@@ -8,7 +8,7 @@
   Heyvan yeməkləri və qulluq məhsulları: 72/72 məhsul
   Konservləşdirilmiş məhsullar: 324/324 məhsul
   Kosmetika və qulluq vasitələri: 579/579 məhsul
-  Meyvə tərəvəz bitkilər: 79/79 məhsul
+  Meyvə tərəvəz bitkilər: 80/80 məhsul
   Quru meyvə və çərəzlər: 2/2 məhsul
   Quru qida: 762/762 məhsul
   Sağlam yaşam: 152/152 məhsul
@@ -18,4 +18,4 @@
   Təmizlik: 249/249 məhsul
   Uşaq qidası və qulluq vasitələri: 119/119 məhsul
   Yumurta: 8/8 məhsul
-Araz: 173 səhifə, 5734 qiymət oxundu, bazada 2991 məhsul, 20 kateqoriya
+Araz: 173 səhifə, 6023 qiymət oxundu, bazada 3087 məhsul, 20 kateqoriya
