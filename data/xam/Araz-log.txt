@@ -11,11 +11,11 @@
   Meyvə tərəvəz bitkilər: 79/79 məhsul
   Quru meyvə və çərəzlər: 2/2 məhsul
   Quru qida: 762/762 məhsul
-  Sağlam yaşam: 152/152 məhsul
-  Şirniyyat: 693/693 məhsul
-  Spirtsiz içkilər: 421/421 məhsul
-  Süd və emal olunmuş ət məhsulları: 703/703 məhsul
-  Təmizlik: 249/249 məhsul
-  Uşaq qidası və qulluq vasitələri: 119/119 məhsul
-  Yumurta: 8/8 məhsul
-Araz: 173 səhifə, 4626 qiymət oxundu, bazada 3133 məhsul, 20 kateqoriya
+  Sağlam yaşam: 84/152 məhsul
+  Xəta baş verdi: 0 məhsul
+  Xəta baş verdi: 0 məhsul
+  Xəta baş verdi: 0 məhsul
+  Xəta baş verdi: 0 məhsul
+  Xəta baş verdi: 0 məhsul
+  Xəta baş verdi: 0 məhsul
+Araz: 95 səhifə, 2797 qiymət oxundu, bazada 3138 məhsul, 20 kateqoriya
