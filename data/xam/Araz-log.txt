@@ -6,7 +6,7 @@
   Ət məhsulları: 0 məhsul
   Ev əşyaları: 0 məhsul
   Heyvan yeməkləri və qulluq məhsulları: 72/72 məhsul
-  Konservləşdirilmiş məhsullar: 324/324 məhsul
+  Konservləşdirilmiş məhsullar: 323/323 məhsul
   Kosmetika və qulluq vasitələri: 579/579 məhsul
   Meyvə tərəvəz bitkilər: 75/75 məhsul
   Quru meyvə və çərəzlər: 2/2 məhsul
@@ -14,8 +14,8 @@
   Sağlam yaşam: 152/152 məhsul
   Şirniyyat: 693/693 məhsul
   Spirtsiz içkilər: 421/421 məhsul
-  Süd və emal olunmuş ət məhsulları: 705/705 məhsul
+  Süd və emal olunmuş ət məhsulları: 706/706 məhsul
   Təmizlik: 249/249 məhsul
   Uşaq qidası və qulluq vasitələri: 119/119 məhsul
   Yumurta: 8/8 məhsul
-Araz: 173 səhifə, 5806 qiymət oxundu, bazada 3161 məhsul, 20 kateqoriya
+Araz: 173 səhifə, 5052 qiymət oxundu, bazada 3164 məhsul, 20 kateqoriya
