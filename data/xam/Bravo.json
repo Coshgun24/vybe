@@ -632,10 +632,10 @@
 "v": 2
 },
 "AB Tort Nağıl": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "AB Tort Nağıl",
 "p": 12.2,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -872,26 +872,26 @@
 "v": 2
 },
 "Ab Ballı Qozlu Şokoladlı tort 1100qr": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "Ab Ballı Qozlu Şokoladlı tort 1100qr",
 "p": 17.1,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Ab Heart Cake 600qr": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "Ab Heart Cake 600qr",
 "p": 14.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Ab Mars Cake Large 1200qr": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "Ab Mars Cake Large 1200qr",
 "p": 15.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -904,18 +904,18 @@
 "v": 2
 },
 "Ab Tiramisu Cake Medium": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "Ab Tiramisu Cake Medium",
 "p": 16.59,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Ab White Forest Tort": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "Ab White Forest Tort",
 "p": 16.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -1487,10 +1487,10 @@
 "u": ""
 },
 "Abad Xiyar Turşusu 720qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Abad Xiyar Turşusu 720qr",
 "p": 4.45,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -3634,95 +3634,95 @@
 "k": "tz-corklr-40",
 "n": "Alma Fuji Super kq",
 "p": 2.55,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Alma Fuji kq": {
-"k": "orqanik-mhsullar-120",
+"k": "tz-corklr-40",
 "n": "Alma Fuji kq",
-"p": 1.75,
-"t": "2026-12-30T12:49:54+00:00",
+"p": 1.69,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Alma Golden Super kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Alma Golden Super kq",
 "p": 2.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Alma Golden kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Alma Golden kq",
-"p": 2.39,
-"t": "2026-12-31T22:39:50+00:00",
+"p": 1.79,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Alma Granny Smith Super kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Alma Granny Smith Super kq",
 "p": 2.59,
-"t": "2026-12-25T21:57:18+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Alma Granny Smith kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Alma Granny Smith kq",
-"p": 1.99,
-"t": "2026-12-31T22:39:50+00:00",
+"p": 1.49,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Alma Palmet Qırmızı kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Alma Palmet Qırmızı kq",
 "p": 2.29,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Alma Pink kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Alma Pink kq",
 "p": 1.85,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Alma Qala Super kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Alma Qala Super kq",
 "p": 2.15,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Alma Qala kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Alma Qala kq",
 "p": 1.79,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Alma Qızıl Əhməd kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Alma Qızıl Əhməd kq",
 "p": 4.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Alma Smirinka kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Alma Smirinka kq",
 "p": 2.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -3735,10 +3735,10 @@
 "v": 2
 },
 "Alma Stornarid kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Alma Stornarid kq",
 "p": 1.79,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -6207,42 +6207,42 @@
 "v": 2
 },
 "Armud Konfrans Avropa kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Armud Konfrans Avropa kq",
 "p": 6.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Armud Konfrans Yerli kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Armud Konfrans Yerli kq",
 "p": 1.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Armud Meşə Gözəli kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Armud Meşə Gözəli kq",
 "p": 2.39,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Armud Santa Maria kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Armud Santa Maria kq",
 "p": 2.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Armud Williams Kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Armud Williams Kq",
 "p": 4.09,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -6703,10 +6703,10 @@
 "v": 2
 },
 "Ats Tort Ekler 60qr": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "Ats Tort Ekler 60qr",
 "p": 1.1,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -6863,66 +6863,66 @@
 "v": 2
 },
 "Aura T.kgz Perfumed_12*4": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Aura T.kgz Perfumed_12*4",
 "p": 18.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Aura Tualet Kağızı 3 Qat 8əd": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Aura Tualet Kağızı 3 Qat 8əd",
 "p": 5.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Aura Tualet Kağızı Dekorlu 3 Qat 4əd": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Aura Tualet Kağızı Dekorlu 3 Qat 4əd",
 "p": 2.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Aura Tualet Kağızı Lavanda 4əd 3 Qat": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Aura Tualet Kağızı Lavanda 4əd 3 Qat",
 "p": 5.09,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Aura Tualet Kağızı Perfumed 4əd": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Aura Tualet Kağızı Perfumed 4əd",
-"p": 1.65,
-"t": "2026-12-31T22:39:50+00:00",
+"p": 6.59,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Aura Tualet Kağızı Ətirli 3 qat 16+16 Ədədli": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Aura Tualet Kağızı Ətirli 3 qat 16+16 Ədədli",
 "p": 19.0,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Aura Tualet Kağızı Ətirli Dekorlu 3 Qat 8əd": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Aura Tualet Kağızı Ətirli Dekorlu 3 Qat 8əd",
 "p": 12.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Aura tualet kagizi 3 qat 16+16 ededli": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Aura tualet kagizi 3 qat 16+16 ededli",
 "p": 12.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -6990,10 +6990,10 @@
 "v": 2
 },
 "Avokado kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Avokado kq",
-"p": 11.49,
-"t": "2026-12-31T22:39:50+00:00",
+"p": 9.69,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -7302,10 +7302,10 @@
 "v": 2
 },
 "Azovskaya Albalılı Marmelad": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Azovskaya Albalılı Marmelad",
 "p": 2.79,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -7398,10 +7398,10 @@
 "v": 2
 },
 "Azovskaya Orginal Günəbaxan Halvası": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Azovskaya Orginal Günəbaxan Halvası",
 "p": 3.9,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -8557,10 +8557,10 @@
 "v": 2
 },
 "Badam Qabıqlı kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Badam Qabıqlı kq",
 "p": 6.45,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -8789,18 +8789,18 @@
 "v": 2
 },
 "Bagdan Badımcan Tomat Sousunda 450qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Bagdan Badımcan Tomat Sousunda 450qr",
 "p": 2.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bagdan Leco 680qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Bagdan Leco 680qr",
 "p": 4.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -9325,18 +9325,18 @@
 "v": 2
 },
 "Balqabaq Mini kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Balqabaq Mini kq",
 "p": 1.79,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Balqabaq kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Balqabaq kq",
 "p": 0.89,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -9365,10 +9365,10 @@
 "v": 2
 },
 "Banan kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Banan kq",
-"p": 2.99,
-"t": "2026-12-31T22:39:50+00:00",
+"p": 1.99,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -9405,10 +9405,10 @@
 "v": 2
 },
 "Banvit Dondurulmuş Panirlənmiş Toyuq Qanadları kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Banvit Dondurulmuş Panirlənmiş Toyuq Qanadları kq",
 "p": 17.65,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -10066,18 +10066,18 @@
 "v": 2
 },
 "Bağdan Badımcan Kürüsü 450qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Bağdan Badımcan Kürüsü 450qr",
 "p": 3.75,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bağdan Badımcan Kürüsü 680qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Bağdan Badımcan Kürüsü 680qr",
 "p": 3.69,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -10106,10 +10106,10 @@
 "v": 2
 },
 "Bağdan Leço 450qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Bağdan Leço 450qr",
 "p": 2.65,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -10162,18 +10162,18 @@
 "v": 2
 },
 "Bağdan Xiyar Turşusu 1500ml": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bağdan Xiyar Turşusu 1500ml",
 "p": 6.99,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bağdan Xiyar Turşusu 680qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bağdan Xiyar Turşusu 680qr",
 "p": 3.55,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -11384,10 +11384,10 @@
 "v": 2
 },
 "Belocka 7 Dad Duzlu Günəbaxan Tumları 80 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Belocka 7 Dad Duzlu Günəbaxan Tumları 80 qr",
 "p": 0.9,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -11584,82 +11584,82 @@
 "v": 2
 },
 "Beloçka Ağ Günəbaxan Tumu 100qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Beloçka Ağ Günəbaxan Tumu 100qr",
 "p": 1.65,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Beloçka Ağ Günəbaxan Tumu 50qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Beloçka Ağ Günəbaxan Tumu 50qr",
 "p": 0.75,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Beloçka Dakota Duzlu Günəbaxan Tumu 100qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Beloçka Dakota Duzlu Günəbaxan Tumu 100qr",
 "p": 1.55,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Beloçka Dakoto Duzlu Günəbaxan Tumu 60qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Beloçka Dakoto Duzlu Günəbaxan Tumu 60qr",
 "p": 0.9,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Beloçka Duzlu Qara Tum 70 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Beloçka Duzlu Qara Tum 70 qr",
 "p": 0.85,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Beloçka Qara Günəbaxan Tumu 120qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Beloçka Qara Günəbaxan Tumu 120qr",
 "p": 0.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Beloçka Qara Günəbaxan Tumu 25qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Beloçka Qara Günəbaxan Tumu 25qr",
 "p": 0.25,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Beloçka Qara Günəbaxan Tumu 40qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Beloçka Qara Günəbaxan Tumu 40qr",
 "p": 0.55,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Beloçka Qara Günəbaxan Tumu 70qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Beloçka Qara Günəbaxan Tumu 70qr",
 "p": 0.75,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Beloçka Qara Quadro Günəbaxan Tumu 80qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Beloçka Qara Quadro Günəbaxan Tumu 80qr",
 "p": 0.85,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -12008,26 +12008,26 @@
 "v": 2
 },
 "Berrak Turşu Salatalik N1 680qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Berrak Turşu Salatalik N1 680qr",
 "p": 6.29,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Berrak Turşu Salatlıq 340qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Berrak Turşu Salatlıq 340qr",
 "p": 3.69,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Berrak Turşu Salatlıq N2 680qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Berrak Turşu Salatlıq N2 680qr",
 "p": 4.49,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -12607,18 +12607,18 @@
 "v": 2
 },
 "Bibər Rəngli kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Bibər Rəngli kq",
-"p": 3.99,
-"t": "2026-12-31T22:39:50+00:00",
+"p": 2.99,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bibər İdxal": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Bibər İdxal",
 "p": 3.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -14974,10 +14974,10 @@
 "v": 2
 },
 "Bizim Tarla 650 qr Leco (Şüşə Qabda)": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Bizim Tarla 650 qr Leco (Şüşə Qabda)",
 "p": 6.4,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -14990,10 +14990,10 @@
 "v": 2
 },
 "Bizim Tarla Ajvar Salatı 315qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Bizim Tarla Ajvar Salatı 315qr",
 "p": 5.15,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -15038,26 +15038,26 @@
 "v": 2
 },
 "Bizim Tarla Ağ Xiyar Turşu 660qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bizim Tarla Ağ Xiyar Turşu 660qr",
 "p": 3.65,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bizim Tarla Badımcan Kürüsü 300qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Bizim Tarla Badımcan Kürüsü 300qr",
 "p": 2.55,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bizim Tarla Badımcan Kürüsü 660qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Bizim Tarla Badımcan Kürüsü 660qr",
 "p": 4.25,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -15086,10 +15086,10 @@
 "v": 2
 },
 "Bizim Tarla Bolqar Usulu Xiyar Turşusu 670qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bizim Tarla Bolqar Usulu Xiyar Turşusu 670qr",
 "p": 5.0,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -15198,18 +15198,18 @@
 "v": 2
 },
 "Bizim Tarla Kornişon Turşusu 670 qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bizim Tarla Kornişon Turşusu 670 qr",
 "p": 5.6,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bizim Tarla Kök Salatı 630qr": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Bizim Tarla Kök Salatı 630qr",
 "p": 4.29,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -15222,26 +15222,26 @@
 "v": 2
 },
 "Bizim Tarla Manqal Salatı 300qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Bizim Tarla Manqal Salatı 300qr",
 "p": 2.45,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bizim Tarla Manqal Salatı 630qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Bizim Tarla Manqal Salatı 630qr",
 "p": 4.65,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bizim Tarla Marinad Turşu 670qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bizim Tarla Marinad Turşu 670qr",
 "p": 5.0,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -15254,10 +15254,10 @@
 "v": 2
 },
 "Bizim Tarla Mini Kornişon Xiyar Turşusu 670qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bizim Tarla Mini Kornişon Xiyar Turşusu 670qr",
 "p": 6.19,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -15334,26 +15334,26 @@
 "v": 2
 },
 "Bizim Tarla Xardalli Xiyar Turşu 670qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bizim Tarla Xardalli Xiyar Turşu 670qr",
 "p": 5.0,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bizim Tarla Xiyar Turşu 2 1kq1": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bizim Tarla Xiyar Turşu 2 1kq1",
 "p": 10.45,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bizim Tarla Xiyar Turşusu 670qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bizim Tarla Xiyar Turşusu 670qr",
-"p": 4.59,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 4.65,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -15478,18 +15478,18 @@
 "v": 2
 },
 "Bizimki Ev Lecosu 250ml": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Bizimki Ev Lecosu 250ml",
 "p": 3.85,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bizimki Kozde Badımcan Kürüsü 250ml": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Bizimki Kozde Badımcan Kürüsü 250ml",
 "p": 3.85,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -16565,18 +16565,18 @@
 "v": 2
 },
 "Bonduella Xiyar TUrşusu Koreya üsülü 720 ml": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bonduella Xiyar TUrşusu Koreya üsülü 720 ml",
 "p": 4.59,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bonduella Xiyar Turşusu 720 ml": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bonduella Xiyar Turşusu 720 ml",
 "p": 4.59,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -16693,10 +16693,10 @@
 "v": 2
 },
 "Bonduelle Turşu Xiyar 580ml Şüşə": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bonduelle Turşu Xiyar 580ml Şüşə",
 "p": 5.39,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -16717,18 +16717,18 @@
 "v": 2
 },
 "Bonduelle Xiyar Turşusu cin usulu 500 ml": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bonduelle Xiyar Turşusu cin usulu 500 ml",
 "p": 3.75,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bonduelle Xiyar Şüşə 720ml": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bonduelle Xiyar Şüşə 720ml",
 "p": 6.45,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -17220,10 +17220,10 @@
 "v": 2
 },
 "Borges zeytun pitted green lemon and orange 314ml": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Borges zeytun pitted green lemon and orange 314ml",
 "p": 4.79,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -17379,10 +17379,10 @@
 "v": 2
 },
 "Bostan Badımcan Kürüsü 700qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Bostan Badımcan Kürüsü 700qr",
 "p": 4.19,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -17411,34 +17411,34 @@
 "v": 2
 },
 "Bostan Lənkaran Xiyar Turşu 2kq": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bostan Lənkaran Xiyar Turşu 2kq",
 "p": 5.5,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bostan Lənkəran Xiyar Turşu 700qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bostan Lənkəran Xiyar Turşu 700qr",
 "p": 2.3,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bostan Xiyar Turşusu 2kq": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bostan Xiyar Turşusu 2kq",
 "p": 6.7,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Bostan Xiyar Turşusu 700qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Bostan Xiyar Turşusu 700qr",
 "p": 2.15,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -18402,26 +18402,26 @@
 "v": 2
 },
 "Burcu Acı Süs Bibər Turşusu 310qr": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Burcu Acı Süs Bibər Turşusu 310qr",
 "p": 4.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Burcu Avşar Acı Bibər Sousu 320 qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Burcu Avşar Acı Bibər Sousu 320 qr",
 "p": 4.09,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Burcu Avşar Şirin Bibər Sousu 320 qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Burcu Avşar Şirin Bibər Sousu 320 qr",
 "p": 4.09,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -18514,18 +18514,18 @@
 "v": 2
 },
 "Burcu Kornişon Xiyar Şüşə 580qr": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Burcu Kornişon Xiyar Şüşə 580qr",
 "p": 5.25,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Burcu Közlənmiş Bibər 560 qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Burcu Közlənmiş Bibər 560 qr",
 "p": 6.45,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -19345,10 +19345,10 @@
 "v": 2
 },
 "Can Kakaolu Badam Lokumu Kq": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Can Kakaolu Badam Lokumu Kq",
 "p": 9.89,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -19369,10 +19369,10 @@
 "v": 2
 },
 "Can Lokum Xırda 800qr": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Can Lokum Xırda 800qr",
 "p": 6.09,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -19385,10 +19385,10 @@
 "v": 2
 },
 "Can Mix Çərəzli Lokum 450qr": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Can Mix Çərəzli Lokum 450qr",
 "p": 11.0,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -19417,10 +19417,10 @@
 "v": 2
 },
 "Can Pismaniye Cantali 260qr": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Can Pismaniye Cantali 260qr",
 "p": 6.99,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -19441,26 +19441,26 @@
 "v": 2
 },
 "Can Prens Lokum 260qr": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Can Prens Lokum 260qr",
 "p": 5.2,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Can Prenses Lokum 360qr": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Can Prenses Lokum 360qr",
 "p": 5.2,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Can Quş Lokum Plastik 180qr": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Can Quş Lokum Plastik 180qr",
 "p": 1.6,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -19561,10 +19561,10 @@
 "v": 2
 },
 "Can-pa Pudralı Lokum kq 5010": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Can-pa Pudralı Lokum kq 5010",
 "p": 6.49,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -19644,23 +19644,23 @@
 "k": "turk-sirniyyatlar-138",
 "n": "Canpa Assorti Lokum",
 "p": 4.55,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Canpa Assorti Lokum 250qr": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Canpa Assorti Lokum 250qr",
 "p": 3.3,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Canpa Assorti Lokum 350qr": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Canpa Assorti Lokum 350qr",
 "p": 7.49,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -19673,26 +19673,26 @@
 "v": 2
 },
 "Canpa Dilim Marmelad": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Canpa Dilim Marmelad",
 "p": 4.09,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Canpa Fındıqlı Lokum": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Canpa Fındıqlı Lokum",
 "p": 7.99,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Canpa Qozlu Lokum": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Canpa Qozlu Lokum",
 "p": 5.29,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -19705,18 +19705,18 @@
 "v": 2
 },
 "Canpa Quş Nabat Lokumu 250qr": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Canpa Quş Nabat Lokumu 250qr",
 "p": 3.3,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Canpa Sadə Marmelad": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Canpa Sadə Marmelad",
 "p": 7.09,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -19732,7 +19732,7 @@
 "k": "turk-sirniyyatlar-138",
 "n": "Canpe Kadayıflı Sultan Lokum",
 "p": 4.15,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -20297,42 +20297,42 @@
 "v": 2
 },
 "Chacha 5 edviyyatli ala tum 100qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Chacha 5 edviyyatli ala tum 100qr",
 "p": 3.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Chacha duzlu ala tum 100qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Chacha duzlu ala tum 100qr",
 "p": 3.15,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Chacha karamelli ala tum 100qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Chacha karamelli ala tum 100qr",
 "p": 3.75,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Chacha pekan ala tum 100qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Chacha pekan ala tum 100qr",
 "p": 3.65,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Chacha sade ala tum 100qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Chacha sade ala tum 100qr",
 "p": 3.15,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -21092,7 +21092,7 @@
 "k": "tumlar-142",
 "n": "Ciko Duzlu Ildirim Günəbaxan Tumu 100qr",
 "p": 0.99,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -21100,7 +21100,7 @@
 "k": "tumlar-142",
 "n": "Ciko Ildirim Qara Tum 60qr",
 "p": 0.8,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -21108,7 +21108,7 @@
 "k": "tumlar-142",
 "n": "Ciko Qara Tum 25qr",
 "p": 0.19,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -21441,18 +21441,18 @@
 "v": 2
 },
 "Cinn Qovrulmuş Günəbaxan Tumu 140qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Cinn Qovrulmuş Günəbaxan Tumu 140qr",
 "p": 2.79,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Cinn Velikan Günəbaxan Tumu Duzlu 100qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Cinn Velikan Günəbaxan Tumu Duzlu 100qr",
 "p": 2.15,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -24604,10 +24604,10 @@
 "v": 2
 },
 "Cuğundur kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Cuğundur kq",
 "p": 0.59,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -24668,18 +24668,18 @@
 "v": 2
 },
 "D. Vanya Fasol Po Domashnemu 480qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "D. Vanya Fasol Po Domashnemu 480qr",
 "p": 5.9,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "D. Vanya Kornishon Fransız 680qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "D. Vanya Kornishon Fransız 680qr",
 "p": 6.9,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -24692,50 +24692,50 @@
 "v": 2
 },
 "D.Vanya Kornişon Fransız 460qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "D.Vanya Kornişon Fransız 460qr",
 "p": 6.9,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "D.Vanya Leço Konservi 680 qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "D.Vanya Leço Konservi 680 qr",
 "p": 5.9,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "D.Vanya Xiyar Turşusu Berlin Üsulu 680 qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "D.Vanya Xiyar Turşusu Berlin Üsulu 680 qr",
 "p": 6.9,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "D.Vanya Zakusocka Venqerskaya 460qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "D.Vanya Zakusocka Venqerskaya 460qr",
 "p": 5.9,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "D.Vanya Zakuzka Melitapol 460 qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "D.Vanya Zakuzka Melitapol 460 qr",
 "p": 5.9,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "D.vanya Zakuska Toskanskaya 460qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "D.vanya Zakuska Toskanskaya 460qr",
 "p": 5.9,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -29593,10 +29593,10 @@
 "v": 2
 },
 "Dyadya Vanya Kornişon Berlinsayağı 350qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Dyadya Vanya Kornişon Berlinsayağı 350qr",
 "p": 5.9,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -30689,10 +30689,10 @@
 "v": 2
 },
 "Elite Xiyar Turşusu 720qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Elite Xiyar Turşusu 720qr",
 "p": 3.2,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -33153,7 +33153,7 @@
 "k": "tualet-kagzlar-194",
 "n": "Familia Tualet Kağızı 2 Qat 4əd",
 "p": 2.89,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -33166,18 +33166,18 @@
 "v": 2
 },
 "Fanat Ala Günəbaxan Tumları 60 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Fanat Ala Günəbaxan Tumları 60 qr",
 "p": 0.8,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Fanat Ala Günəbaxan Tumu 100 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Fanat Ala Günəbaxan Tumu 100 qr",
 "p": 1.4,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -33230,18 +33230,18 @@
 "v": 2
 },
 "Fanat Qara Günəbaxan Tumları 70 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Fanat Qara Günəbaxan Tumları 70 qr",
 "p": 0.75,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Fanat Qara Günəbaxan Tumu 120 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Fanat Qara Günəbaxan Tumu 120 qr",
 "p": 1.2,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -33622,10 +33622,10 @@
 "v": 2
 },
 "Farel Armud kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Farel Armud kq",
 "p": 3.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -40942,10 +40942,10 @@
 "v": 2
 },
 "Gül Kələmi kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Gül Kələmi kq",
 "p": 3.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -41046,10 +41046,10 @@
 "v": 2
 },
 "Günəbaxan Tumu Mister Tum 120qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Günəbaxan Tumu Mister Tum 120qr",
 "p": 1.5,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -41525,10 +41525,10 @@
 "v": 2
 },
 "Hagris Göbələk 3D Asorti 314qr": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Hagris Göbələk 3D Asorti 314qr",
 "p": 4.29,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -41987,10 +41987,10 @@
 "v": 2
 },
 "Haqris Şirin Qarğıdalı 212ml": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Haqris Şirin Qarğıdalı 212ml",
 "p": 1.95,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -42946,10 +42946,10 @@
 "v": 2
 },
 "Hicaz Bud Butulka Açıq kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Hicaz Bud Butulka Açıq kq",
 "p": 6.19,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -43114,10 +43114,10 @@
 "v": 2
 },
 "Hicaz Təzə Bud Bütöv Açıq kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Hicaz Təzə Bud Bütöv Açıq kq",
 "p": 5.39,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -43146,10 +43146,10 @@
 "v": 2
 },
 "Hicaz Təzə Toyuq Açıq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Hicaz Təzə Toyuq Açıq",
 "p": 5.79,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -43162,10 +43162,10 @@
 "v": 2
 },
 "Hicaz teze ciyer aciq kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Hicaz teze ciyer aciq kq",
 "p": 3.19,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -44714,10 +44714,10 @@
 "v": 2
 },
 "Indi Layt Dondurulmuş Hind Quşu Bud Sümüksüz": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Indi Layt Dondurulmuş Hind Quşu Bud Sümüksüz",
 "p": 18.99,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -44725,7 +44725,7 @@
 "k": "toyuq-mhsullar-18",
 "n": "Indi Layt Dondurulmuş Hind Quşu Dirəyi kq",
 "p": 12.49,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -45685,7 +45685,7 @@
 "k": "tumlar-142",
 "n": "Jinn Duzlu Ala Günəbaxan Tumu 200qr",
 "p": 4.19,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -45701,7 +45701,7 @@
 "k": "tumlar-142",
 "n": "Jinn Duzlu Qara Günəbaxan Tumu 100qr",
 "p": 1.89,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -45725,7 +45725,7 @@
 "k": "tumlar-142",
 "n": "Jinn Qara Günabaxan Tumu",
 "p": 1.89,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -46330,10 +46330,10 @@
 "v": 2
 },
 "Kabak kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Kabak kq",
 "p": 2.85,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -46898,10 +46898,10 @@
 "v": 2
 },
 "Kartof Gedebey kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Kartof Gedebey kq",
 "p": 1.89,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -46938,42 +46938,42 @@
 "v": 2
 },
 "Kartof Yerli kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Kartof Yerli kq",
 "p": 1.69,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Kartof Yuyulmuş kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Kartof Yuyulmuş kq",
 "p": 1.79,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Kartof kababliq 1 kg.": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Kartof kababliq 1 kg.",
 "p": 1.95,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Kartof set 1 kg": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Kartof set 1 kg",
 "p": 1.75,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Kartof Şirin kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Kartof Şirin kq",
 "p": 7.15,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -47882,10 +47882,10 @@
 "v": 2
 },
 "Kinkan kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Kinkan kq",
 "p": 5.55,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -48066,10 +48066,10 @@
 "v": 2
 },
 "Kleenex Tualet Kağızı Çobanyastığı 3 Qat 4əd": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Kleenex Tualet Kağızı Çobanyastığı 3 Qat 4əd",
 "p": 3.69,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -48077,7 +48077,7 @@
 "k": "tualet-kagzlar-194",
 "n": "Kleenex Tualet Kağızı Ətirli 3 Qat 4əd",
 "p": 3.69,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -50474,10 +50474,10 @@
 "v": 2
 },
 "Kök Yerli kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Kök Yerli kq",
-"p": 1.15,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 1.19,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -50490,10 +50490,10 @@
 "v": 2
 },
 "Közlənmiş Badımcan Qurusu 200qr Zira": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Közlənmiş Badımcan Qurusu 200qr Zira",
 "p": 5.19,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -50626,18 +50626,18 @@
 "v": 2
 },
 "Kələm Ağ kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Kələm Ağ kq",
-"p": 0.69,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 0.85,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Kələm Qırmızı kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Kələm Qırmızı kq",
 "p": 1.25,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -50650,18 +50650,18 @@
 "v": 2
 },
 "Kənd Çolpası 1əd": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Kənd Çolpası 1əd",
 "p": 7.3,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Kərəviz Kökü kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Kərəviz Kökü kq",
 "p": 3.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -50874,10 +50874,10 @@
 "v": 2
 },
 "La Luna Tualet Kağızı 2 Qat 8əd": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "La Luna Tualet Kağızı 2 Qat 8əd",
 "p": 5.65,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -51433,10 +51433,10 @@
 "v": 2
 },
 "Lastocka ala gunebaxan tumu 50qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Lastocka ala gunebaxan tumu 50qr",
 "p": 0.5,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -51444,7 +51444,7 @@
 "k": "tumlar-142",
 "n": "Lastoçka Qara Günabaxan Tumu",
 "p": 1.0,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -51593,10 +51593,10 @@
 "v": 2
 },
 "Laym kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Laym kq",
 "p": 16.39,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -52497,10 +52497,10 @@
 "v": 2
 },
 "Limon Yerli": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Limon Yerli",
 "p": 2.29,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -53712,34 +53712,34 @@
 "v": 2
 },
 "Lukashinskiye Ev Sayağı Badımcan Kürüsü 340qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Lukashinskiye Ev Sayağı Badımcan Kürüsü 340qr",
 "p": 4.6,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Lukashinskiye Kənd Sayağı Xiyar Turşusu 670qr": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Lukashinskiye Kənd Sayağı Xiyar Turşusu 670qr",
 "p": 6.75,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Lukashinskiye Leço 450qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Lukashinskiye Leço 450qr",
 "p": 5.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Lukashinskiye Nazik Badımcan Kürüsü 460qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Lukashinskiye Nazik Badımcan Kürüsü 460qr",
 "p": 5.29,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -54040,18 +54040,18 @@
 "v": 2
 },
 "Ləziz Çərəz Balqabaq Tumları Təmizlənmiş 200qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Ləziz Çərəz Balqabaq Tumları Təmizlənmiş 200qr",
 "p": 5.19,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Ləziz Çərəz Balqabaq Türk 200 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Ləziz Çərəz Balqabaq Türk 200 qr",
 "p": 4.89,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -54232,10 +54232,10 @@
 "v": 2
 },
 "Ləziz Çərəz Sucuq 350qr": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Ləziz Çərəz Sucuq 350qr",
 "p": 8.99,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -55176,10 +55176,10 @@
 "v": 2
 },
 "Mamam Bakery Napaleon Tort Medium": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "Mamam Bakery Napaleon Tort Medium",
 "p": 15.59,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -55224,26 +55224,26 @@
 "v": 2
 },
 "Mamam Bakery Snickers Medium": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "Mamam Bakery Snickers Medium",
 "p": 20.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mamam Bakery Tort Giləmeyvəli": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "Mamam Bakery Tort Giləmeyvəli",
 "p": 11.25,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mamam Bakery Tort Şokoladlı": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "Mamam Bakery Tort Şokoladlı",
 "p": 13.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -55354,32 +55354,32 @@
 "Mandarin Murkot": {
 "k": "tz-corklr-40",
 "n": "Mandarin Murkot",
-"p": 2.79,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 3.39,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mandarin Yerli Super kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Mandarin Yerli Super kq",
-"p": 3.29,
-"t": "2026-12-31T22:39:50+00:00",
+"p": 2.79,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mandarin Yerli kq": {
 "k": "tz-corklr-40",
 "n": "Mandarin Yerli kq",
-"p": 2.29,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 2.19,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Manqo kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Manqo kq",
 "p": 11.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -55840,34 +55840,34 @@
 "v": 2
 },
 "Masado badimcan kurusu 450qr.": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Masado badimcan kurusu 450qr.",
 "p": 3.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Masado kornison tursusu 680qr.": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Masado kornison tursusu 680qr.",
 "p": 3.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Masado leco 450qr.": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Masado leco 450qr.",
 "p": 3.29,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Masado leco 680qr.": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-kurulri-107",
 "n": "Masado leco 680qr.",
 "p": 4.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -55888,34 +55888,34 @@
 "v": 2
 },
 "Masado qirmizi lobya 410qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Masado qirmizi lobya 410qr",
 "p": 3.29,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Masado soyulmus pomidor 680qr.": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Masado soyulmus pomidor 680qr.",
 "p": 2.79,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Masado xiyar tursusu 1.5kq.": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Masado xiyar tursusu 1.5kq.",
-"p": 4.69,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 6.49,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Masado xiyar tursusu 680qr.": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Masado xiyar tursusu 680qr.",
-"p": 2.19,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 2.6,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -56015,10 +56015,10 @@
 "v": 2
 },
 "Master Jarki Günəbaxan Tumu 250qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Master Jarki Günəbaxan Tumu 250qr",
 "p": 2.15,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -56783,18 +56783,18 @@
 "v": 2
 },
 "Mc Cain Dondurulmuş Kənd Sayağı Kartof Fri 2.5kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Mc Cain Dondurulmuş Kənd Sayağı Kartof Fri 2.5kq",
 "p": 15.8,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mc Cain Dondurulmuş Soğan Halqaları 1kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Mc Cain Dondurulmuş Soğan Halqaları 1kq",
 "p": 14.0,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -57207,26 +57207,26 @@
 "v": 2
 },
 "Mercan Dondurulmuş Toyuq Pətənəyi Qabda kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mercan Dondurulmuş Toyuq Pətənəyi Qabda kq",
 "p": 7.3,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mercan Donmuş Toyuq File Farşı Qab kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mercan Donmuş Toyuq File Farşı Qab kq",
 "p": 5.99,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mercan Premium Soyudulmuş Bud Bütöv kq 21133": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mercan Premium Soyudulmuş Bud Bütöv kq 21133",
 "p": 4.99,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -57239,34 +57239,34 @@
 "v": 2
 },
 "Mercan Təzə Qanad Qabda kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mercan Təzə Qanad Qabda kq",
 "p": 8.05,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mercan Təzə Toyuq Bacaq Qabda kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mercan Təzə Toyuq Bacaq Qabda kq",
 "p": 8.05,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mercan Təzə Toyuq Bel Tiri": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mercan Təzə Toyuq Bel Tiri",
 "p": 2.3,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mercan Təzə Toyuq Bud Qabda kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mercan Təzə Toyuq Bud Qabda kq",
 "p": 7.85,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -59046,10 +59046,10 @@
 "v": 2
 },
 "Miratorq Klassik Toyuq Naqqetsi 1.5kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Miratorq Klassik Toyuq Naqqetsi 1.5kq",
 "p": 24.99,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -59181,10 +59181,10 @@
 "v": 2
 },
 "Misir Mandarini kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Misir Mandarini kq",
 "p": 3.29,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -59341,10 +59341,10 @@
 "v": 2
 },
 "Mister T Qara Günəbaxan Hd Duzlu 70qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Mister T Qara Günəbaxan Hd Duzlu 70qr",
 "p": 0.9,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -59352,23 +59352,23 @@
 "k": "tumlar-142",
 "n": "Mister Tum Ala Günəbaxan Tumu 100qr",
 "p": 1.5,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mister Tum Ala Günəbaxan Tumu 50qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Mister Tum Ala Günəbaxan Tumu 50qr",
 "p": 0.89,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mister Tum Ağ Tum 40qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Mister Tum Ağ Tum 40qr",
 "p": 0.8,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -59376,31 +59376,31 @@
 "k": "tumlar-142",
 "n": "Mister Tum Ağ Tum 80 Qr",
 "p": 1.5,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mister Tum Balqabaq Tumları 40 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Mister Tum Balqabaq Tumları 40 qr",
 "p": 1.5,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mister Tum Balqabaq Tumu 80 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Mister Tum Balqabaq Tumu 80 qr",
 "p": 3.1,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mister Tum Dakota 170qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Mister Tum Dakota 170qr",
 "p": 1.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -59432,7 +59432,7 @@
 "k": "tumlar-142",
 "n": "Mister Tum Günəbaxan Tumu 25 Qr",
 "p": 0.35,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -59440,7 +59440,7 @@
 "k": "tumlar-142",
 "n": "Mister Tum Günəbaxan Tumu 70qr",
 "p": 0.9,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -59493,10 +59493,10 @@
 "v": 2
 },
 "Mister Tum Qara Günəbaxan Tumu Dəniz Duzlu 110qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Mister Tum Qara Günəbaxan Tumu Dəniz Duzlu 110qr",
 "p": 1.5,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -59565,10 +59565,10 @@
 "v": 2
 },
 "Mister tum premium qara tum 220qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Mister tum premium qara tum 220qr",
 "p": 2.3,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -61820,10 +61820,10 @@
 "v": 2
 },
 "Möcüzə Tort Kremli (M) 900gr.": {
-"k": "corklr-v-un-mmulatlar-39",
+"k": "tortlar-46",
 "n": "Möcüzə Tort Kremli (M) 900gr.",
 "p": 16.69,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -61908,42 +61908,42 @@
 "v": 2
 },
 "Mərcan Donmuş Bud Dibi Qabda kq 3618": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mərcan Donmuş Bud Dibi Qabda kq 3618",
 "p": 7.8,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mərcan Donmuş Toyuq Budu Qabda kq 3619": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mərcan Donmuş Toyuq Budu Qabda kq 3619",
 "p": 7.6,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mərcan Donmuş Toyuq Ciyeri Qab kq 3621": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mərcan Donmuş Toyuq Ciyeri Qab kq 3621",
 "p": 4.15,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mərcan Donmuş Toyuq Farşı Qab kq 3623": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mərcan Donmuş Toyuq Farşı Qab kq 3623",
 "p": 3.99,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mərcan Donmuş Toyuq Filesi Qab kq 3620": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mərcan Donmuş Toyuq Filesi Qab kq 3620",
 "p": 11.29,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -61964,10 +61964,10 @@
 "v": 2
 },
 "Mərcan Donmuş Toyuq Qanadi Qab kq 3624": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mərcan Donmuş Toyuq Qanadi Qab kq 3624",
 "p": 8.0,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -61980,10 +61980,10 @@
 "v": 2
 },
 "Mərcan Premium Soyudulmuş Bud kq 21015": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mərcan Premium Soyudulmuş Bud kq 21015",
 "p": 6.29,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -61996,26 +61996,26 @@
 "v": 2
 },
 "Mərcan Premium Soyudulmuş Filesi kq 21016": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mərcan Premium Soyudulmuş Filesi kq 21016",
 "p": 8.99,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mərcan Premium Soyudulmuş Qanad kq 21013": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mərcan Premium Soyudulmuş Qanad kq 21013",
 "p": 6.89,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Mərcan Soyulmuş Toyuq Filesi Qabda": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Mərcan Soyulmuş Toyuq Filesi Qabda",
 "p": 11.25,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -62513,10 +62513,10 @@
 "v": 2
 },
 "Nar Armudu kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Nar Armudu kq",
 "p": 2.85,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -68671,10 +68671,10 @@
 "v": 2
 },
 "Osmanlı Tel Kadayıfı 500qr": {
-"k": "sirin-lzztlr-135",
+"k": "turk-sirniyyatlar-138",
 "n": "Osmanlı Tel Kadayıfı 500qr",
 "p": 4.25,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -71408,24 +71408,24 @@
 "Papi Soft Tualet Kağızı 3 Qat 32 Rulon": {
 "k": "tualet-kagzlar-194",
 "n": "Papi Soft Tualet Kağızı 3 Qat 32 Rulon",
-"p": 10.99,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 13.49,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Papi Soft Tualet Kağızı 3 Qat 4 Rulon": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papi Soft Tualet Kağızı 3 Qat 4 Rulon",
 "p": 2.19,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Papi Soft Tualet Kağızı 3 Qat 8 Rulon": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papi Soft Tualet Kağızı 3 Qat 8 Rulon",
 "p": 6.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -71462,10 +71462,10 @@
 "v": 2
 },
 "Papia Deluxe Tualet Kağızı 4kat 8/7": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papia Deluxe Tualet Kağızı 4kat 8/7",
 "p": 5.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -71558,74 +71558,74 @@
 "v": 2
 },
 "Papia Tualet Kağızı 3 Qat 16 Rulon": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papia Tualet Kağızı 3 Qat 16 Rulon",
 "p": 7.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Papia Tualet Kağızı 3 Qat 4əd Secret Garden": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papia Tualet Kağızı 3 Qat 4əd Secret Garden",
 "p": 2.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Papia Tualet Kağızı Balı Çiçəyi 3 qat 32 rulon": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papia Tualet Kağızı Balı Çiçəyi 3 qat 32 rulon",
 "p": 13.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Papia Tualet Kağızı Deluxe 4 Qat 4əd": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papia Tualet Kağızı Deluxe 4 Qat 4əd",
 "p": 3.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Papia Tualet Kağızı Dlx Dolce 4 Qat 4 Rulon": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papia Tualet Kağızı Dlx Dolce 4 Qat 4 Rulon",
 "p": 3.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Papia Tualet Kağızı Gül Bağı 3 Qat 4 Rulon": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papia Tualet Kağızı Gül Bağı 3 Qat 4 Rulon",
 "p": 2.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Papia Tualet Kağızı Çiyələkli 3 Qat 4əd": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papia Tualet Kağızı Çiyələkli 3 Qat 4əd",
 "p": 2.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Papia tualet kagizi 3 qat 4 rulon": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papia tualet kagizi 3 qat 4 rulon",
 "p": 2.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Papilion Tualet Kağızı 3 qat 24 rulon": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Papilion Tualet Kağızı 3 qat 24 rulon",
 "p": 9.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -72105,87 +72105,87 @@
 "k": "tumlar-142",
 "n": "Patron 4d Böyük 110qr",
 "p": 0.95,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Patron Fantastik Ag Tum 70 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Patron Fantastik Ag Tum 70 qr",
 "p": 1.09,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Patron Fantastik Ağ Tums 50 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Patron Fantastik Ağ Tums 50 qr",
 "p": 0.85,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Patron Premium Ağ Tum 150qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Patron Premium Ağ Tum 150qr",
 "p": 1.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Patron Qara Tum 120qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Patron Qara Tum 120qr",
 "p": 1.25,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Patron Qara Tum 4d 50qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Patron Qara Tum 4d 50qr",
 "p": 0.65,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Patron Qara Tum 70qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Patron Qara Tum 70qr",
 "p": 0.79,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Patron Tum 4D 80qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Patron Tum 4D 80qr",
 "p": 0.8,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Patron Tum Lepe Sadə 30qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Patron Tum Lepe Sadə 30qr",
 "p": 0.39,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Patron Yaquar Ala Tum 100qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Patron Yaquar Ala Tum 100qr",
 "p": 0.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Patron Yaquar Ala Tum 60qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Patron Yaquar Ala Tum 60qr",
 "p": 0.85,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -72193,7 +72193,7 @@
 "k": "tumlar-142",
 "n": "Patron Yaquar Duzsuz Ala Tum 100qr",
 "p": 1.49,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -73917,26 +73917,26 @@
 "v": 2
 },
 "Pomella kg.": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Pomella kg.",
 "p": 6.45,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Pomidor Salxım kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Pomidor Salxım kq",
-"p": 2.79,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 3.99,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Pomidor Slivka kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Pomidor Slivka kq",
 "p": 4.39,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -73968,15 +73968,15 @@
 "k": "trvzlr-14",
 "n": "Pomidor Zirə kq",
 "p": 4.99,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Pomidor kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Pomidor kq",
-"p": 2.69,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 3.49,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -74005,10 +74005,10 @@
 "v": 2
 },
 "Pomidor Çəhrayı kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Pomidor Çəhrayı kq",
-"p": 2.69,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 2.39,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -74293,10 +74293,10 @@
 "v": 2
 },
 "Poqrebok Kornişan Xİyar TUrşusu 350 ml": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Poqrebok Kornişan Xİyar TUrşusu 350 ml",
 "p": 3.79,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -74413,18 +74413,18 @@
 "v": 2
 },
 "Portağal Mısır kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Portağal Mısır kq",
 "p": 2.89,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Portağal kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Portağal kq",
-"p": 1.99,
-"t": "2026-12-31T22:39:50+00:00",
+"p": 1.59,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -77652,18 +77652,18 @@
 "v": 2
 },
 "Qreyfurt Afrika kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Qreyfurt Afrika kq",
 "p": 3.39,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Qreypfrut Yaşıl kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Qreypfrut Yaşıl kq",
 "p": 5.95,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -77764,10 +77764,10 @@
 "v": 2
 },
 "Qırmızı Soğan kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Qırmızı Soğan kq",
 "p": 2.55,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -81593,10 +81593,10 @@
 "v": 2
 },
 "Sabald kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Sabald kq",
 "p": 9.59,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -82105,26 +82105,26 @@
 "v": 2
 },
 "Salfet Papia Tualet 3qat 32-0624": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Salfet Papia Tualet 3qat 32-0624",
 "p": 13.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Salima Dondurulmuş Bütöv Ördək Halal 2kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Salima Dondurulmuş Bütöv Ördək Halal 2kq",
 "p": 36.49,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Salima Dondurulmuş Ördək Budu kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Salima Dondurulmuş Ördək Budu kq",
 "p": 36.99,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -82132,7 +82132,7 @@
 "k": "toyuq-mhsullar-18",
 "n": "Salima Dondurulmuş Ördək Filesi kq",
 "p": 39.49,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -82841,10 +82841,10 @@
 "v": 2
 },
 "Sarımsaq kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Sarımsaq kq",
 "p": 7.15,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -84571,18 +84571,18 @@
 "v": 2
 },
 "Selpak Tualet Kağızı 8əd Ətirli": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Selpak Tualet Kağızı 8əd Ətirli",
-"p": 8.99,
-"t": "2026-12-31T22:39:50+00:00",
+"p": 12.5,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Selpak Tualet Kağızı Deluxe 3 Qat 4 Rulon": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Selpak Tualet Kağızı Deluxe 3 Qat 4 Rulon",
 "p": 4.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -84598,7 +84598,7 @@
 "k": "tualet-kagzlar-194",
 "n": "Selpak Tualet Kağızı Pudra Ətirli 3 Qat 4əd",
 "p": 4.49,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -84606,15 +84606,15 @@
 "k": "tualet-kagzlar-194",
 "n": "Selpak Tualet Kağızı Soft 3 Qat 4əd",
 "p": 4.49,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Selpak Tualet Kağızı Super Soft 3 Qat 8 Rulon": {
-"k": "kagz-mhsullar-190",
+"k": "tualet-kagzlar-194",
 "n": "Selpak Tualet Kağızı Super Soft 3 Qat 8 Rulon",
-"p": 8.99,
-"t": "2026-12-31T22:39:50+00:00",
+"p": 12.5,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -85019,10 +85019,10 @@
 "v": 2
 },
 "Servolyuks Alfoor Toyuq Paket Kq 13542": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Servolyuks Alfoor Toyuq Paket Kq 13542",
 "p": 7.15,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -85267,10 +85267,10 @@
 "v": 2
 },
 "Seçmə Badımcan kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Seçmə Badımcan kq",
 "p": 7.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -86003,42 +86003,42 @@
 "v": 2
 },
 "Siyəzən Bud Dibi Qabda Kq 24596": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Siyəzən Bud Dibi Qabda Kq 24596",
 "p": 7.29,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Siyəzən Donmuş Bud Butulka Qabda kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Siyəzən Donmuş Bud Butulka Qabda kq",
 "p": 6.29,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Siyəzən Donmuş File Qabda kq 5": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Siyəzən Donmuş File Qabda kq 5",
 "p": 9.19,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Siyəzən Donmuş Toyuq Göy Paketdə Kq 24054": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Siyəzən Donmuş Toyuq Göy Paketdə Kq 24054",
 "p": 6.49,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Siyəzən Farş Dondurulmuş Qabda Kq 24597": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Siyəzən Farş Dondurulmuş Qabda Kq 24597",
 "p": 4.0,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -86051,10 +86051,10 @@
 "v": 2
 },
 "Siyəzən Qanad Qabda Donmuş Kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Siyəzən Qanad Qabda Donmuş Kq",
 "p": 6.79,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -86067,10 +86067,10 @@
 "v": 2
 },
 "Siyəzən Toyuq Bud Butulka 6462": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Siyəzən Toyuq Bud Butulka 6462",
 "p": 5.99,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -86091,10 +86091,10 @@
 "v": 2
 },
 "Siyəzən Toyuq Ciyəri kq 6459": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Siyəzən Toyuq Ciyəri kq 6459",
 "p": 2.89,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -86115,10 +86115,10 @@
 "v": 2
 },
 "Siyəzən Toyuq Qanadı 6465": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Siyəzən Toyuq Qanadı 6465",
 "p": 6.19,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -86155,18 +86155,18 @@
 "v": 2
 },
 "Siyəzən Təzə Toyuq Yaşıl Paketdə 1010": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Siyəzən Təzə Toyuq Yaşıl Paketdə 1010",
-"p": 5.59,
-"t": "2027-01-01T13:39:05+00:00",
+"p": 5.89,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Siyəzən Çiyər Qabda Donmuş kq 14": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Siyəzən Çiyər Qabda Donmuş kq 14",
 "p": 4.0,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -88954,10 +88954,10 @@
 "v": 2
 },
 "Soğan Qırmızı kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Soğan Qırmızı kq",
 "p": 1.89,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -88978,18 +88978,18 @@
 "v": 2
 },
 "Soğan kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Soğan kq",
 "p": 1.69,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Soğan Şallot kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Soğan Şallot kq",
 "p": 6.15,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -92038,10 +92038,10 @@
 "v": 2
 },
 "Səba Toyuq Filesi Boşqabda kq": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "Səba Toyuq Filesi Boşqabda kq",
 "p": 8.89,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -92334,10 +92334,10 @@
 "v": 2
 },
 "Tadım Ala Günəbaxan Tumu 80qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Tadım Ala Günəbaxan Tumu 80qr",
 "p": 1.6,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -92366,18 +92366,18 @@
 "v": 2
 },
 "Tadım Balqabaq Tumları 40 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Tadım Balqabaq Tumları 40 qr",
 "p": 1.59,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Tadım Duzlu Dakota Günəbaxan Tumları 80 qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Tadım Duzlu Dakota Günəbaxan Tumları 80 qr",
 "p": 1.6,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -92533,10 +92533,10 @@
 "v": 2
 },
 "Tamarind kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Tamarind kq",
 "p": 21.49,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -94357,18 +94357,18 @@
 "v": 2
 },
 "Turp Ağ kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Turp Ağ kq",
 "p": 1.85,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Turp Qırmızı kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Turp Qırmızı kq",
 "p": 1.79,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -98626,18 +98626,18 @@
 "v": 2
 },
 "Xiyar Melit kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Xiyar Melit kq",
-"p": 4.99,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 5.89,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Xiyar Patron kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Xiyar Patron kq",
 "p": 7.99,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -99432,10 +99432,10 @@
 "v": 2
 },
 "Xurma Sıxburun kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Xurma Sıxburun kq",
 "p": 1.39,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -99552,10 +99552,10 @@
 "v": 2
 },
 "Yak 1.5kq Kornişon Turşu-kalay": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Yak 1.5kq Kornişon Turşu-kalay",
 "p": 11.6,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -99576,10 +99576,10 @@
 "v": 2
 },
 "Yakamoz 3 1kq Kornishon Turşu Kalaycıoğlu": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Yakamoz 3 1kq Kornishon Turşu Kalaycıoğlu",
 "p": 16.4,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -99608,26 +99608,26 @@
 "v": 2
 },
 "Yakamoz Kalaycıoğlu Kornişon Turşu 660ml": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Yakamoz Kalaycıoğlu Kornişon Turşu 660ml",
-"p": 4.49,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 5.15,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Yakamoz Kor.Turşu 370 Ml-kalaycioglu": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Yakamoz Kor.Turşu 370 Ml-kalaycioglu",
 "p": 4.45,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Yakamoz Çubuq Xiyar Turşusu 370 ml": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Yakamoz Çubuq Xiyar Turşusu 370 ml",
 "p": 5.35,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -99784,18 +99784,18 @@
 "v": 2
 },
 "Yarı Qiymət Qara Günəbaxan Tumu 220qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Yarı Qiymət Qara Günəbaxan Tumu 220qr",
 "p": 1.0,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Yarıqiymət Ala Günəbaxan Tumu 60qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Yarıqiymət Ala Günəbaxan Tumu 60qr",
 "p": 0.5,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -100136,10 +100136,10 @@
 "v": 2
 },
 "Yerli Kardinal Üzüm kq": {
-"k": "meyvlr-13",
+"k": "tz-corklr-40",
 "n": "Yerli Kardinal Üzüm kq",
 "p": 3.59,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -100280,18 +100280,18 @@
 "v": 2
 },
 "Yonca Ajvar 350qr": {
-"k": "konservlr-v-suplar-101",
+"k": "trvz-salatlar-108",
 "n": "Yonca Ajvar 350qr",
 "p": 4.79,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Yonca Alman Tipli Kornişon Xiyar Turşusu 720ml": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Yonca Alman Tipli Kornişon Xiyar Turşusu 720ml",
 "p": 2.99,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -100328,18 +100328,18 @@
 "v": 2
 },
 "Yonca Kornison Xiyar Turşusu 720ml": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Yonca Kornison Xiyar Turşusu 720ml",
 "p": 2.99,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Yonca Kornişon Xiyar Turşusu 370ml": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Yonca Kornişon Xiyar Turşusu 370ml",
-"p": 2.99,
-"t": "2026-12-30T22:46:38+00:00",
+"p": 3.79,
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -101040,10 +101040,10 @@
 "v": 2
 },
 "Yuyulmush kartof kq": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Yuyulmush kartof kq",
 "p": 1.79,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -101536,10 +101536,10 @@
 "v": 2
 },
 "Zeytursan Turşu Salatlıq 1.6kq": {
-"k": "xiyar-tursular-111",
+"k": "tursu-mhsullar-110",
 "n": "Zeytursan Turşu Salatlıq 1.6kq",
 "p": 10.49,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -101816,18 +101816,18 @@
 "v": 2
 },
 "Zirə Göbələk Dilimlənmiş 400qr": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Zirə Göbələk Dilimlənmiş 400qr",
 "p": 2.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Zirə Göbələyi 250qr": {
-"k": "meyv-v-trvz-mhsullar-12",
+"k": "trvzlr-14",
 "n": "Zirə Göbələyi 250qr",
 "p": 1.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -102243,23 +102243,23 @@
 "k": "tumlar-142",
 "n": "Çiko Ağ Günəbaxan Tumu 50qr",
 "p": 0.7,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Çiko Ağ Tum 100qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Çiko Ağ Tum 100qr",
 "p": 1.4,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Çiko Ağ Tum 70qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Çiko Ağ Tum 70qr",
 "p": 0.99,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -102299,15 +102299,15 @@
 "k": "tumlar-142",
 "n": "Çiko Qara Günəbaxan Tumu 70qr",
 "p": 0.75,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Çiko Qara Tum 120qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Çiko Qara Tum 120qr",
 "p": 1.19,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -102328,10 +102328,10 @@
 "v": 2
 },
 "Çiko Qovrulmuş Günəbaxan Tumu Ləpəsi 30qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Çiko Qovrulmuş Günəbaxan Tumu Ləpəsi 30qr",
 "p": 0.4,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -102344,18 +102344,18 @@
 "v": 2
 },
 "Çin Kələmi kq": {
-"k": "tz-corklr-40",
+"k": "trvzlr-14",
 "n": "Çin Kələmi kq",
 "p": 3.29,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "Çin Qovrulmuş Günəbaxan Tumu 250qr": {
-"k": "cips-crz-v-qlyanaltlar-140",
+"k": "tumlar-142",
 "n": "Çin Qovrulmuş Günəbaxan Tumu 250qr",
 "p": 4.59,
-"t": "2026-12-31T22:39:50+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
@@ -103681,15 +103681,15 @@
 "k": "toyuq-mhsullar-18",
 "n": "İndi Layt Dondurulmuş Hinduşka Budu",
 "p": 12.49,
-"t": "2026-12-30T22:46:38+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
 "İndi Layt Dondurulmuş Hinquşu Döş Əti": {
-"k": "t-v-toyuq-mhsullar-16",
+"k": "toyuq-mhsullar-18",
 "n": "İndi Layt Dondurulmuş Hinquşu Döş Əti",
 "p": 26.15,
-"t": "2027-01-01T13:39:05+00:00",
+"t": "2027-01-01T22:44:47+00:00",
 "u": "",
 "v": 2
 },
